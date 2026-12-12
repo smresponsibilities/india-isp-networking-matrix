@@ -1,0 +1,31 @@
+{
+  "title": "India ISP Networking Matrix",
+  "purpose": "Dated plan and circle observations, including privacy-preserving cloud connectivity measurements.",
+  "kind": "isp",
+  "categories": [
+    "Fixed broadband",
+    "Mobile broadband",
+    "Cloud connectivity"
+  ],
+  "metadata_fields": [
+    "isp",
+    "city_circle",
+    "plan",
+    "access_technology",
+    "cgnat_public_ipv4",
+    "static_ip_cost",
+    "ipv6_prefix_delegation",
+    "ont_firmware",
+    "bridge_mode",
+    "pppoe_ipoe",
+    "router_configuration",
+    "cloud_endpoint",
+    "address_family",
+    "measurement_window",
+    "sample_count",
+    "latency_summary",
+    "limitations",
+    "evidence_class"
+  ],
+  "launch_gate": "25 plan/circle observations (proposed)"
+}
