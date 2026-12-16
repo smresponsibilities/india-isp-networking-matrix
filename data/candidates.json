@@ -148,5 +148,35 @@
     "status": "under-review",
     "reason": "National comparison tariff and commitment discounts. No installation or network measurement performed.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.netplus.co.in/broadband-plans/",
+    "status": "under-review",
+    "reason": "Nine monthly named offers; symmetric advertised speeds, regional eligibility conditional. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.mysiti.in/plans-pricing",
+    "status": "under-review",
+    "reason": "Sixteen offers, base fees, GST and displayed totals; arithmetic discrepancies retained. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://asianetbroadband.in/fiber-broadband-plans/",
+    "status": "under-review",
+    "reason": "Kerala offer cards; INR 440 at up to 100 Mbps, INR 699 unlimited without readable speed. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://keralavisionisp.com/broadband-plans",
+    "status": "under-review",
+    "reason": "Direct page extraction returned no readable lines. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://openstream.co.in/broadband/answers/kerala-vision-monthly-broadband-plans",
+    "status": "under-review",
+    "reason": "Secondary tariff extraction; awaiting primary confirmation. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
   }
 ]

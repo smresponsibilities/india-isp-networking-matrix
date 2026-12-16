@@ -74,6 +74,41 @@
       "scope": "National comparison tariff and commitment discounts",
       "observed_on": "2026-12-16",
       "kind": "official"
+    },
+    {
+      "id": "netplus-tariffs",
+      "url": "https://www.netplus.co.in/broadband-plans/",
+      "scope": "Nine monthly named offers; symmetric advertised speeds, regional eligibility conditional",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "siti-tariffs",
+      "url": "https://www.mysiti.in/plans-pricing",
+      "scope": "Sixteen offers, base fees, GST and displayed totals; arithmetic discrepancies retained",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "asianet-fiber",
+      "url": "https://asianetbroadband.in/fiber-broadband-plans/",
+      "scope": "Kerala offer cards; INR 440 at up to 100 Mbps, INR 699 unlimited without readable speed",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "keralavision-plans",
+      "url": "https://keralavisionisp.com/broadband-plans",
+      "scope": "Direct page extraction returned no readable lines",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "keralavision-secondary",
+      "url": "https://openstream.co.in/broadband/answers/kerala-vision-monthly-broadband-plans",
+      "scope": "Secondary tariff extraction; awaiting primary confirmation",
+      "observed_on": "2026-12-16",
+      "kind": "community"
     }
   ],
   "records": [
@@ -1965,7 +2000,1211 @@
         ]
       },
       "contradictions": []
+    },
+    {
+      "id": "netplus-netz",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Netplus",
+        "state": null,
+        "city": null,
+        "pack": "NetZ",
+        "advertised_mbps": 75,
+        "listed_price_inr": 449,
+        "price_period": "1 month",
+        "gst_included": null,
+        "upload_mbps": 75,
+        "download_mbps": 75,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "netplus-tariffs"
+        ],
+        "pack": [
+          "netplus-tariffs"
+        ],
+        "advertised_mbps": [
+          "netplus-tariffs"
+        ],
+        "listed_price_inr": [
+          "netplus-tariffs"
+        ],
+        "price_period": [
+          "netplus-tariffs"
+        ],
+        "upload_mbps": [
+          "netplus-tariffs"
+        ],
+        "download_mbps": [
+          "netplus-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "netplus-netx",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Netplus",
+        "state": null,
+        "city": null,
+        "pack": "NetX",
+        "advertised_mbps": 100,
+        "listed_price_inr": 499,
+        "price_period": "1 month",
+        "gst_included": null,
+        "upload_mbps": 100,
+        "download_mbps": 100,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "netplus-tariffs"
+        ],
+        "pack": [
+          "netplus-tariffs"
+        ],
+        "advertised_mbps": [
+          "netplus-tariffs"
+        ],
+        "listed_price_inr": [
+          "netplus-tariffs"
+        ],
+        "price_period": [
+          "netplus-tariffs"
+        ],
+        "upload_mbps": [
+          "netplus-tariffs"
+        ],
+        "download_mbps": [
+          "netplus-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "netplus-netpro",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Netplus",
+        "state": null,
+        "city": null,
+        "pack": "NetPro",
+        "advertised_mbps": 150,
+        "listed_price_inr": 549,
+        "price_period": "1 month",
+        "gst_included": null,
+        "upload_mbps": 150,
+        "download_mbps": 150,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "netplus-tariffs"
+        ],
+        "pack": [
+          "netplus-tariffs"
+        ],
+        "advertised_mbps": [
+          "netplus-tariffs"
+        ],
+        "listed_price_inr": [
+          "netplus-tariffs"
+        ],
+        "price_period": [
+          "netplus-tariffs"
+        ],
+        "upload_mbps": [
+          "netplus-tariffs"
+        ],
+        "download_mbps": [
+          "netplus-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "netplus-netultra",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Netplus",
+        "state": null,
+        "city": null,
+        "pack": "NetUltra",
+        "advertised_mbps": 200,
+        "listed_price_inr": 599,
+        "price_period": "1 month",
+        "gst_included": null,
+        "upload_mbps": 200,
+        "download_mbps": 200,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "netplus-tariffs"
+        ],
+        "pack": [
+          "netplus-tariffs"
+        ],
+        "advertised_mbps": [
+          "netplus-tariffs"
+        ],
+        "listed_price_inr": [
+          "netplus-tariffs"
+        ],
+        "price_period": [
+          "netplus-tariffs"
+        ],
+        "upload_mbps": [
+          "netplus-tariffs"
+        ],
+        "download_mbps": [
+          "netplus-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "netplus-netmax",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Netplus",
+        "state": null,
+        "city": null,
+        "pack": "NetMax",
+        "advertised_mbps": 250,
+        "listed_price_inr": 699,
+        "price_period": "1 month",
+        "gst_included": null,
+        "upload_mbps": 250,
+        "download_mbps": 250,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "netplus-tariffs"
+        ],
+        "pack": [
+          "netplus-tariffs"
+        ],
+        "advertised_mbps": [
+          "netplus-tariffs"
+        ],
+        "listed_price_inr": [
+          "netplus-tariffs"
+        ],
+        "price_period": [
+          "netplus-tariffs"
+        ],
+        "upload_mbps": [
+          "netplus-tariffs"
+        ],
+        "download_mbps": [
+          "netplus-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "netplus-netinfinity",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Netplus",
+        "state": null,
+        "city": null,
+        "pack": "NetInfinity",
+        "advertised_mbps": 300,
+        "listed_price_inr": 799,
+        "price_period": "1 month",
+        "gst_included": null,
+        "upload_mbps": 300,
+        "download_mbps": 300,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "netplus-tariffs"
+        ],
+        "pack": [
+          "netplus-tariffs"
+        ],
+        "advertised_mbps": [
+          "netplus-tariffs"
+        ],
+        "listed_price_inr": [
+          "netplus-tariffs"
+        ],
+        "price_period": [
+          "netplus-tariffs"
+        ],
+        "upload_mbps": [
+          "netplus-tariffs"
+        ],
+        "download_mbps": [
+          "netplus-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "netplus-diamond",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Netplus",
+        "state": null,
+        "city": null,
+        "pack": "Diamond",
+        "advertised_mbps": 500,
+        "listed_price_inr": 999,
+        "price_period": "1 month",
+        "gst_included": null,
+        "upload_mbps": 500,
+        "download_mbps": 500,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "netplus-tariffs"
+        ],
+        "pack": [
+          "netplus-tariffs"
+        ],
+        "advertised_mbps": [
+          "netplus-tariffs"
+        ],
+        "listed_price_inr": [
+          "netplus-tariffs"
+        ],
+        "price_period": [
+          "netplus-tariffs"
+        ],
+        "upload_mbps": [
+          "netplus-tariffs"
+        ],
+        "download_mbps": [
+          "netplus-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "netplus-platinium",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Netplus",
+        "state": null,
+        "city": null,
+        "pack": "Platinium",
+        "advertised_mbps": 600,
+        "listed_price_inr": 1499,
+        "price_period": "1 month",
+        "gst_included": null,
+        "upload_mbps": 600,
+        "download_mbps": 600,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "netplus-tariffs"
+        ],
+        "pack": [
+          "netplus-tariffs"
+        ],
+        "advertised_mbps": [
+          "netplus-tariffs"
+        ],
+        "listed_price_inr": [
+          "netplus-tariffs"
+        ],
+        "price_period": [
+          "netplus-tariffs"
+        ],
+        "upload_mbps": [
+          "netplus-tariffs"
+        ],
+        "download_mbps": [
+          "netplus-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "netplus-spark",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Netplus",
+        "state": null,
+        "city": null,
+        "pack": "SPARK",
+        "advertised_mbps": 1000,
+        "listed_price_inr": 2499,
+        "price_period": "1 month",
+        "gst_included": null,
+        "upload_mbps": 1000,
+        "download_mbps": 1000,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "netplus-tariffs"
+        ],
+        "pack": [
+          "netplus-tariffs"
+        ],
+        "advertised_mbps": [
+          "netplus-tariffs"
+        ],
+        "listed_price_inr": [
+          "netplus-tariffs"
+        ],
+        "price_period": [
+          "netplus-tariffs"
+        ],
+        "upload_mbps": [
+          "netplus-tariffs"
+        ],
+        "download_mbps": [
+          "netplus-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "siti-50-30d",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "SITI Broadband",
+        "state": null,
+        "city": null,
+        "pack": "50 Mbps / 30 days",
+        "advertised_mbps": 50,
+        "listed_price_inr": 499,
+        "price_period": "30 days",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "siti-tariffs"
+        ],
+        "pack": [
+          "siti-tariffs"
+        ],
+        "advertised_mbps": [
+          "siti-tariffs"
+        ],
+        "listed_price_inr": [
+          "siti-tariffs"
+        ],
+        "price_period": [
+          "siti-tariffs"
+        ],
+        "gst_included": [
+          "siti-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "siti-50-90d",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "SITI Broadband",
+        "state": null,
+        "city": null,
+        "pack": "50 Mbps / 90 days",
+        "advertised_mbps": 50,
+        "listed_price_inr": 1467,
+        "price_period": "90 days",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "siti-tariffs"
+        ],
+        "pack": [
+          "siti-tariffs"
+        ],
+        "advertised_mbps": [
+          "siti-tariffs"
+        ],
+        "listed_price_inr": [
+          "siti-tariffs"
+        ],
+        "price_period": [
+          "siti-tariffs"
+        ],
+        "gst_included": [
+          "siti-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "siti-50-210d",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "SITI Broadband",
+        "state": null,
+        "city": null,
+        "pack": "50 Mbps / 210 days",
+        "advertised_mbps": 50,
+        "listed_price_inr": 2994,
+        "price_period": "210 days",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "siti-tariffs"
+        ],
+        "pack": [
+          "siti-tariffs"
+        ],
+        "advertised_mbps": [
+          "siti-tariffs"
+        ],
+        "listed_price_inr": [
+          "siti-tariffs"
+        ],
+        "price_period": [
+          "siti-tariffs"
+        ],
+        "gst_included": [
+          "siti-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "siti-50-365d",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "SITI Broadband",
+        "state": null,
+        "city": null,
+        "pack": "50 Mbps / 365 days",
+        "advertised_mbps": 50,
+        "listed_price_inr": 4990,
+        "price_period": "365 days",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "siti-tariffs"
+        ],
+        "pack": [
+          "siti-tariffs"
+        ],
+        "advertised_mbps": [
+          "siti-tariffs"
+        ],
+        "listed_price_inr": [
+          "siti-tariffs"
+        ],
+        "price_period": [
+          "siti-tariffs"
+        ],
+        "gst_included": [
+          "siti-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "siti-100-30d",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "SITI Broadband",
+        "state": null,
+        "city": null,
+        "pack": "100 Mbps / 30 days",
+        "advertised_mbps": 100,
+        "listed_price_inr": 699,
+        "price_period": "30 days",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "siti-tariffs"
+        ],
+        "pack": [
+          "siti-tariffs"
+        ],
+        "advertised_mbps": [
+          "siti-tariffs"
+        ],
+        "listed_price_inr": [
+          "siti-tariffs"
+        ],
+        "price_period": [
+          "siti-tariffs"
+        ],
+        "gst_included": [
+          "siti-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "siti-100-90d",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "SITI Broadband",
+        "state": null,
+        "city": null,
+        "pack": "100 Mbps / 90 days",
+        "advertised_mbps": 100,
+        "listed_price_inr": 2055,
+        "price_period": "90 days",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "siti-tariffs"
+        ],
+        "pack": [
+          "siti-tariffs"
+        ],
+        "advertised_mbps": [
+          "siti-tariffs"
+        ],
+        "listed_price_inr": [
+          "siti-tariffs"
+        ],
+        "price_period": [
+          "siti-tariffs"
+        ],
+        "gst_included": [
+          "siti-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "siti-100-180d",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "SITI Broadband",
+        "state": null,
+        "city": null,
+        "pack": "100 Mbps / 180 days",
+        "advertised_mbps": 100,
+        "listed_price_inr": 2940,
+        "price_period": "180 days",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "siti-tariffs"
+        ],
+        "pack": [
+          "siti-tariffs"
+        ],
+        "advertised_mbps": [
+          "siti-tariffs"
+        ],
+        "listed_price_inr": [
+          "siti-tariffs"
+        ],
+        "price_period": [
+          "siti-tariffs"
+        ],
+        "gst_included": [
+          "siti-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "siti-100-356d",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "SITI Broadband",
+        "state": null,
+        "city": null,
+        "pack": "100 Mbps / 356 days",
+        "advertised_mbps": 100,
+        "listed_price_inr": 4500,
+        "price_period": "356 days",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "siti-tariffs"
+        ],
+        "pack": [
+          "siti-tariffs"
+        ],
+        "advertised_mbps": [
+          "siti-tariffs"
+        ],
+        "listed_price_inr": [
+          "siti-tariffs"
+        ],
+        "price_period": [
+          "siti-tariffs"
+        ],
+        "gst_included": [
+          "siti-tariffs"
+        ]
+      },
+      "contradictions": [
+        {
+          "field": "price_period",
+          "value": "12 months",
+          "source_id": "siti-tariffs",
+          "context": "Plan caption says 12 months but validity explicitly says 356 days"
+        }
+      ]
+    },
+    {
+      "id": "siti-200-30d",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "SITI Broadband",
+        "state": null,
+        "city": null,
+        "pack": "200 Mbps / 30 days",
+        "advertised_mbps": 200,
+        "listed_price_inr": 899,
+        "price_period": "30 days",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "siti-tariffs"
+        ],
+        "pack": [
+          "siti-tariffs"
+        ],
+        "advertised_mbps": [
+          "siti-tariffs"
+        ],
+        "listed_price_inr": [
+          "siti-tariffs"
+        ],
+        "price_period": [
+          "siti-tariffs"
+        ],
+        "gst_included": [
+          "siti-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "siti-200-90d",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "SITI Broadband",
+        "state": null,
+        "city": null,
+        "pack": "200 Mbps / 90 days",
+        "advertised_mbps": 200,
+        "listed_price_inr": 2643,
+        "price_period": "90 days",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "siti-tariffs"
+        ],
+        "pack": [
+          "siti-tariffs"
+        ],
+        "advertised_mbps": [
+          "siti-tariffs"
+        ],
+        "listed_price_inr": [
+          "siti-tariffs"
+        ],
+        "price_period": [
+          "siti-tariffs"
+        ],
+        "gst_included": [
+          "siti-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "siti-200-180d",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "SITI Broadband",
+        "state": null,
+        "city": null,
+        "pack": "200 Mbps / 180 days",
+        "advertised_mbps": 200,
+        "listed_price_inr": 3270,
+        "price_period": "180 days",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "siti-tariffs"
+        ],
+        "pack": [
+          "siti-tariffs"
+        ],
+        "advertised_mbps": [
+          "siti-tariffs"
+        ],
+        "listed_price_inr": [
+          "siti-tariffs"
+        ],
+        "price_period": [
+          "siti-tariffs"
+        ],
+        "gst_included": [
+          "siti-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "siti-200-365d",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "SITI Broadband",
+        "state": null,
+        "city": null,
+        "pack": "200 Mbps / 365 days",
+        "advertised_mbps": 200,
+        "listed_price_inr": 5100,
+        "price_period": "365 days",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "siti-tariffs"
+        ],
+        "pack": [
+          "siti-tariffs"
+        ],
+        "advertised_mbps": [
+          "siti-tariffs"
+        ],
+        "listed_price_inr": [
+          "siti-tariffs"
+        ],
+        "price_period": [
+          "siti-tariffs"
+        ],
+        "gst_included": [
+          "siti-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "siti-300-30d",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "SITI Broadband",
+        "state": null,
+        "city": null,
+        "pack": "300 Mbps / 30 days",
+        "advertised_mbps": 300,
+        "listed_price_inr": 999,
+        "price_period": "30 days",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "siti-tariffs"
+        ],
+        "pack": [
+          "siti-tariffs"
+        ],
+        "advertised_mbps": [
+          "siti-tariffs"
+        ],
+        "listed_price_inr": [
+          "siti-tariffs"
+        ],
+        "price_period": [
+          "siti-tariffs"
+        ],
+        "gst_included": [
+          "siti-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "siti-300-90d",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "SITI Broadband",
+        "state": null,
+        "city": null,
+        "pack": "300 Mbps / 90 days",
+        "advertised_mbps": 300,
+        "listed_price_inr": 2937,
+        "price_period": "90 days",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "siti-tariffs"
+        ],
+        "pack": [
+          "siti-tariffs"
+        ],
+        "advertised_mbps": [
+          "siti-tariffs"
+        ],
+        "listed_price_inr": [
+          "siti-tariffs"
+        ],
+        "price_period": [
+          "siti-tariffs"
+        ],
+        "gst_included": [
+          "siti-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "siti-300-180d",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "SITI Broadband",
+        "state": null,
+        "city": null,
+        "pack": "300 Mbps / 180 days",
+        "advertised_mbps": 300,
+        "listed_price_inr": 3600,
+        "price_period": "180 days",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "siti-tariffs"
+        ],
+        "pack": [
+          "siti-tariffs"
+        ],
+        "advertised_mbps": [
+          "siti-tariffs"
+        ],
+        "listed_price_inr": [
+          "siti-tariffs"
+        ],
+        "price_period": [
+          "siti-tariffs"
+        ],
+        "gst_included": [
+          "siti-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "siti-300-365d",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "SITI Broadband",
+        "state": null,
+        "city": null,
+        "pack": "300 Mbps / 365 days",
+        "advertised_mbps": 300,
+        "listed_price_inr": 5460,
+        "price_period": "365 days",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "siti-tariffs"
+        ],
+        "pack": [
+          "siti-tariffs"
+        ],
+        "advertised_mbps": [
+          "siti-tariffs"
+        ],
+        "listed_price_inr": [
+          "siti-tariffs"
+        ],
+        "price_period": [
+          "siti-tariffs"
+        ],
+        "gst_included": [
+          "siti-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "asianet-kerala-100-440",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Asianet Broadband",
+        "state": "Kerala",
+        "city": null,
+        "pack": "Cable TV bundle",
+        "advertised_mbps": 100,
+        "listed_price_inr": 440,
+        "price_period": null,
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "Optical fiber",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "asianet-fiber"
+        ],
+        "state": [
+          "asianet-fiber"
+        ],
+        "pack": [
+          "asianet-fiber"
+        ],
+        "advertised_mbps": [
+          "asianet-fiber"
+        ],
+        "listed_price_inr": [
+          "asianet-fiber"
+        ],
+        "access_technology": [
+          "asianet-fiber"
+        ]
+      },
+      "contradictions": []
     }
   ],
-  "notes": "Sixteen distinct Hyderabad pack/speed offers from main tariff tables. Period, GST, exact address eligibility, upload and download independently specified, and network configuration remain unknown. Two explicit price conflicts are retained. The same page also has a 75 Mbps recommendation; not counted as a confirmed offer.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Excitel explicitly states same prices in all cities: four offers recorded once, not duplicated across cities. Its cards say both unavailable and available for 12 months; term eligibility unresolved. Tata Bengaluru prices are starting prices, period not normalized because prose is ambiguous. Chennai corroborates Mumbai tariffs without duplicate records."
+  "notes": "Sixteen distinct Hyderabad pack/speed offers from main tariff tables. Period, GST, exact address eligibility, upload and download independently specified, and network configuration remain unknown. Two explicit price conflicts are retained. The same page also has a 75 Mbps recommendation; not counted as a confirmed offer.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Excitel explicitly states same prices in all cities: four offers recorded once, not duplicated across cities. Its cards say both unavailable and available for 12 months; term eligibility unresolved. Tata Bengaluru prices are starting prices, period not normalized because prose is ambiguous. Chennai corroborates Mumbai tariffs without duplicate records.\nFourth expansion: SITI base fees are whole-term costs, not monthly equivalents. Published 100 Mbps 356-day offer shows base 4500 + GST 800 but total 5310; 50 Mbps 90-day offer shows base 1467 + GST 266 but total 1731. Preserve discrepancies, do not infer corrected payable total. Netplus availability varies by address; no duplicate city rows. Kerala Vision primary page unreadable; secondary source is a lead only."
 }
