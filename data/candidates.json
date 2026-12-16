@@ -124,5 +124,17 @@
     "status": "under-review",
     "reason": "Quadrant Televentures CONNECT official tariff page reviewed 2026-12-16 lists Platinum plan image labels INR 699/60 Mbps, 799/100 Mbps, 899/150 Mbps, 999/200 Mbps; GST extra and commercial-use FUP 3300 GB. Terms list speed reductions but some price tiers do not match image labels, verify current tariff details and billing duration. Punjab/Chandigarh service areas listed; 200/300/500 Mbps selected areas only. No network test, IPv6/CGNAT/upload unknown.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://gazonindia.com/legal/tariff/",
+    "status": "under-review",
+    "reason": "Gazon Maharashtra official tariff sheet updated 2026-09-14: 90/180/365-day WiFi-only 100 Mbps INR 1695/3390/5085, 200 Mbps 2119/3898/7203, 300 Mbps 2542/4661/8475, 400 Mbps 2712/5085/10169; GST 18% extra. No 30-day plan, symmetric and unlimited advertised. Effective monthly figures are rounded vendor labels. Confirm FUP, address, CGNAT, IPv6 and performance; no network test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.wistech.in/",
+    "status": "under-review",
+    "reason": "WisTech official Northeast India home tariffs reviewed 2026-12-16: 30/50/100/150 Mbps INR 349/499/699/999 per month plus GST; unlimited and OTT advertised. Vendor states coverage in all seven NE states, town-dependent speed and access medium; do not assume satellite availability/licensing from marketing. Verify address, FUP, CGNAT, IPv6, upload and latency; no network test.",
+    "checked_on": "2026-12-16"
   }
 ]
