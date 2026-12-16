@@ -22,5 +22,131 @@
     "status": "under-review",
     "reason": "Delhi NCR public JioFiber/AirFiber offer page: ₹699 plus GST per month, advertised 100 Mbps. Confirm access technology and exact plan before admission.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.excitel.com/broadband-plans/delhi-ncr/",
+    "status": "under-review",
+    "reason": "Excitel Delhi NCR advertised Wi-Fi-only 200 Mbps INR 466/month or 300 Mbps INR 516/month plus GST on 12-month prepaid plans; no FUP advertised. Address availability, actual upload, CGNAT, IPv6, static IP and latency unknown; no measurement.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.actcorp.in/enterprise-business/eb-plans",
+    "status": "under-review",
+    "reason": "ACT enterprise business plan CBB5999 Basic 1Gbps 1M advertises INR 5999/month plus GST, 10 TB FUP and one static IP. Enterprise-only; not evidence of residential static IP. Circle availability, routing, IPv6 and real performance unverified.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tataplayfiber.com/broadband-plans/gurgaon",
+    "status": "under-review",
+    "reason": "Tata Play Fiber Gurgaon official plan page observed 2026-12-16: Lite 100 Mbps plus choice of 4 OTTs advertised INR 850 + GST for one month, INR 800 + GST per month for 3 months, INR 750 + GST per month for 6 months; promotions subject to change. Address eligibility, CGNAT, IPv6, upload speed and latency unverified.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://wsc.cdr.bsnl.co.in/viewAllPlans",
+    "status": "under-review",
+    "reason": "Official BSNL Bharat Fiber plan discovery portal; page content not machine-readable during review, so no tariff, speed, static-IP or coverage claim recorded. Obtain dated circle-specific plan evidence before admission; no actual network measurements.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.actcorp.in/broadband/bengaluru/broadband-plans",
+    "status": "under-review",
+    "reason": "Residential ACT Bengaluru official page lists Performance Pack starting 50 Mbps INR 575 and 100 Mbps INR 775, with FUP and advertised equal download/upload. Taxes, billing duration, actual address eligibility, CGNAT, IPv6, public IP and measured symmetry/latency unverified. Distinct from existing enterprise entry.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://youbroadband.in/broadbandplans_ott.php?city=mumbai",
+    "status": "under-review",
+    "reason": "YOU Broadband official Mumbai broadband/OTT page search index shows 30, 60, 100, 200 Mbps options. Direct fetch inaccessible on 2026-12-16; retain as discovery lead, not verified live tariff. Price, FUP, taxes, address availability, CGNAT, IPv6, upload and latency unverified.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.excitel.com/broadband-plans/khammam/",
+    "status": "under-review",
+    "reason": "Excitel Khammam official city-specific page retrieved 2026-12-16 (web crawl older): Wi-Fi-only up to 100 Mbps INR 449/mo for 12 months, INR 499/mo for 6 months, INR 667/mo for 3 months; 150 Mbps INR 499/550/717 respectively. Terms apply; taxes and live address availability need checkout confirmation. Unlimited advertised; measured upload, latency, CGNAT, IPv6 unknown. Distinct city from existing Delhi NCR.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://alliancebroadband.co.in/kolkatatariff.php",
+    "status": "under-review",
+    "reason": "Alliance Broadband Kolkata official tariff page: Launcher 40 Mbps, 30 days, unlimited advertised, INR 425 + GST; STREAM 80 Mbps, 30 days, unlimited advertised, INR 550 + GST; both advertise 32 OTT apps. Verify current address availability and plan terms, actual upload, CGNAT, IPv6 and latency; no network test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://asianetbroadband.in/locations/broadband-in-kochi/",
+    "status": "under-review",
+    "reason": "Official Asianet Kochi city page observed 2026-12-16: advertised up to 100 Mbps at INR 440 with cable TV, separate INR 699 offer with unlimited data and modem. Billing period, GST, FUP, bundled conditions and address eligibility not established in extracted text; do not treat as confirmed monthly tariff. Upload, CGNAT, IPv6 and measured latency unverified.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.railwireinternet.com/plans",
+    "status": "under-review",
+    "reason": "RailWire regional partner tariff table reviewed 2026-12-16; RailTel service relationship https://www.railtel.in/our-expertise/railwire-broadband.html. Maharashtra unlimited advertised 50 Mbps INR 799 and 100 Mbps INR 999 monthly + GST; Manipur 30 Mbps INR 299/1.5TB then 2 Mbps, 50 Mbps INR 375/2.5TB then 2 Mbps, 100 Mbps INR 690/3.5TB then 2 Mbps; Mizoram 100 Mbps INR 660/2.5TB then 5 Mbps; Rest of NE 100 Mbps INR 599/3TB then 5 Mbps. Confirm local partner, exact address, plan validity, CGNAT, IPv6, upload and latency; no network measurement. Split region rows on admission.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://hathwaybroadband.com/internet-for-everyone/hyderabad/index.aspx",
+    "status": "under-review",
+    "reason": "Hathway Hyderabad official landing page reviewed 2026-12-16 advertises up to 200 Mbps and starting INR 525; billing period, exact plan-price mapping, FUP and taxes not established from headline. Page also mentions INR 99 plus taxes from third month; applicability needs confirmation. Distinct main official page https://www.hathway.com/Broadband/HomeBroadband/Hyderabad advertises up to 300 Mbps. Verify active plans by address, CGNAT, IPv6, upload and latency; no network measurement.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://keralavisionisp.com/broadband-plans",
+    "status": "under-review",
+    "reason": "Kerala Vision Broadband official search-index snapshot advertises INR 399 for 30 days and up to 40 Mbps, crawl within 3 days of 2026-12-16. Direct official page returned no readable text; tariff mapping requires independent confirmation. GST, FUP, address eligibility, upload, CGNAT, IPv6 and latency unknown; no network test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://mysiti.in/plans-pricing",
+    "status": "under-review",
+    "reason": "Official SITI broadband tariff page retrieved 2026-12-16 lists 30-day 50/100/200/300 Mbps at INR 499/699/899/999 before GST, respectively; zero activation fee advertised. Yearly 100 Mbps row states 356 days and inconsistent GST total: flag rather than normalize. Service circle/coverage must be confirmed by address; TRAI provider listing https://trai.gov.in/consumer-info/cgr/internet-service-providers?page=9. FUP, CGNAT, IPv6, upload and latency unverified.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://ekyc.gtplkcbpl.com/broadband-tariff",
+    "status": "under-review",
+    "reason": "Official GTPL KCBPL tariff page reviewed 2026-12-16: Boost 100 Mbps INR 1619 for 4 months, 2699 for 7 months, 4858 for 13 months, each plus 18% GST. Boost 150 Mbps INR 650/30 days, 200 Mbps INR 999/30 days plus GST. PM-WANI and OTT plans distinct; confirm circle, address eligibility, FUP, upload, CGNAT, IPv6 and latency. No network measurement.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.netplus.co.in/wifi-service-provider/ludhiana/",
+    "status": "under-review",
+    "reason": "Official Netplus Ludhiana city page reviewed 2026-12-16; one-month plans advertise 250 Mbps INR 699, 300 Mbps INR 799, 500 Mbps INR 999, 600 Mbps INR 1499, 1 Gbps INR 2499, equal maximum download/upload and unlimited data. Address availability, taxes, FUP details, CGNAT, IPv6 and measured performance unverified.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://wishnet.in/tariff",
+    "status": "under-review",
+    "reason": "Official Wishnet tariff page reviewed 2026-12-16; Value 50/100/125/150 Mbps symmetrical 30-day plans INR 399/499/549/599 plus 18% GST; Biz 100 symmetrical 100 Mbps INR 1499 plus GST for 30 days with static IP included. Business plan not residential static IP evidence. Installation/activation/maintenance excluded; region capacity dependent. Verify circle, address, FUP, CGNAT, IPv6 and measured speeds. PM-WANI entries marked to be announced excluded.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.connectbroadband.in/ftth-plans/",
+    "status": "under-review",
+    "reason": "Quadrant Televentures CONNECT official tariff page reviewed 2026-12-16 lists Platinum plan image labels INR 699/60 Mbps, 799/100 Mbps, 899/150 Mbps, 999/200 Mbps; GST extra and commercial-use FUP 3300 GB. Terms list speed reductions but some price tiers do not match image labels, verify current tariff details and billing duration. Punjab/Chandigarh service areas listed; 200/300/500 Mbps selected areas only. No network test, IPv6/CGNAT/upload unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://gazonindia.com/legal/tariff/",
+    "status": "under-review",
+    "reason": "Gazon Maharashtra official tariff sheet updated 2026-09-14: 90/180/365-day WiFi-only 100 Mbps INR 1695/3390/5085, 200 Mbps 2119/3898/7203, 300 Mbps 2542/4661/8475, 400 Mbps 2712/5085/10169; GST 18% extra. No 30-day plan, symmetric and unlimited advertised. Effective monthly figures are rounded vendor labels. Confirm FUP, address, CGNAT, IPv6 and performance; no network test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.wistech.in/",
+    "status": "under-review",
+    "reason": "WisTech official Northeast India home tariffs reviewed 2026-12-16: 30/50/100/150 Mbps INR 349/499/699/999 per month plus GST; unlimited and OTT advertised. Vendor states coverage in all seven NE states, town-dependent speed and access medium; do not assume satellite availability/licensing from marketing. Verify address, FUP, CGNAT, IPv6, upload and latency; no network test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.airtel.in/plans/broadband/sikkim/",
+    "status": "under-review",
+    "reason": "Official Airtel Sikkim page reviewed 2026-12-16: 40 Mbps INR 499/month plus GST, unlimited data advertised, voice included. Distinct regional evidence from Delhi candidate. Confirm address availability, FUP terms, CGNAT, IPv6, upload and measured latency; no network measurement.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://sikkimitenterprise.com/bsnl/plans",
+    "status": "under-review",
+    "reason": "Sikkim IT Enterprise partner site lists BSNL FTTH plans starting INR 399 and broadband/OTT starting INR 699; general plan overview accessible 2026-12-16, detailed tariff page inaccessible. Partner claims not independently verified against BSNL official tariff; period, speed, GST, FUP, address, CGNAT and IPv6 unresolved. No network measurement.",
+    "checked_on": "2026-12-16"
   }
 ]
