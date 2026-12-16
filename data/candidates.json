@@ -118,5 +118,11 @@
     "status": "under-review",
     "reason": "Official Wishnet tariff page reviewed 2026-12-16; Value 50/100/125/150 Mbps symmetrical 30-day plans INR 399/499/549/599 plus 18% GST; Biz 100 symmetrical 100 Mbps INR 1499 plus GST for 30 days with static IP included. Business plan not residential static IP evidence. Installation/activation/maintenance excluded; region capacity dependent. Verify circle, address, FUP, CGNAT, IPv6 and measured speeds. PM-WANI entries marked to be announced excluded.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.connectbroadband.in/ftth-plans/",
+    "status": "under-review",
+    "reason": "Quadrant Televentures CONNECT official tariff page reviewed 2026-12-16 lists Platinum plan image labels INR 699/60 Mbps, 799/100 Mbps, 899/150 Mbps, 999/200 Mbps; GST extra and commercial-use FUP 3300 GB. Terms list speed reductions but some price tiers do not match image labels, verify current tariff details and billing duration. Punjab/Chandigarh service areas listed; 200/300/500 Mbps selected areas only. No network test, IPv6/CGNAT/upload unknown.",
+    "checked_on": "2026-12-16"
   }
 ]
