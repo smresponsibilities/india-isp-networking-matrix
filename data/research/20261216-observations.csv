@@ -138,3 +138,7 @@
 "alliance-starter","2026-12-16","under-review","Alliance Broadband","","","Starter","80","500","30 days","","","","","","","","","","","",""
 "alliance-launcher","2026-12-16","under-review","Alliance Broadband","","","Launcher","40","425","30 days","","","","","","","","","","","",""
 "alliance-browser","2026-12-16","under-review","Alliance Broadband","","","Browser","50","400","30 days","","","","","","","","","","","",""
+"jio-business-broadband-max","2026-12-16","under-review","Jio","","","Business Broadband Max (business service, not residential)","1000","","","","","","AirFiber UBR network (provider description)","","","","","true","","","Asymmetric; 1 Gbps offer static IP LAN port capped at up to 200 Mbps; Wi-Fi up to 1 Gbps"
+"jio-business-internet-line","2026-12-16","under-review","Jio","","","Business Internet Line (business service)","","","","","","","","","","","","true","true","",""
+"jio-business-office-internet","2026-12-16","under-review","Jio","","","Office Internet (business service)","","","","","","","","","","","","true","","","Provider advertises symmetric upload/download; exact speeds and feasibility depend on offer"
+"jio-business-grownet","2026-12-16","under-review","Jio","","","GrowNet managed business internet","","","","","","","","","","","true","true","","",""

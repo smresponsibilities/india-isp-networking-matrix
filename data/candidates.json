@@ -238,5 +238,35 @@
     "status": "under-review",
     "reason": "TRAI public tariff discovery portal; individual offers require extraction. Unknown fields remain under review.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.jio.com/business/services/connectivity/business-broadband-max/",
+    "status": "under-review",
+    "reason": "Business broadband up to 1 Gbps, public static IP, asymmetric speed; at 1 Gbps LAN static-IP port up to 200 Mbps; tariff widget empty. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.jio.com/business/services/connectivity/business-internet-line/",
+    "status": "under-review",
+    "reason": "Business Internet Line advertises public static IP and burstable speed. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.jio.com/business/services/connectivity/high-speed-internet/",
+    "status": "under-review",
+    "reason": "Office Internet advertises symmetric speeds and static IP, network feasibility required. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.jio.com/business/services/connectivity/grownet-solutions/",
+    "status": "under-review",
+    "reason": "Managed business internet lists static IPv4 and IPv6 dual stack. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.jio.com/business/article/what-makes-business-internet-line-a-unique-leased-line-alternative/",
+    "status": "under-review",
+    "reason": "Provider article documents bridge-mode IP provisioning for Business Internet Line. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
   }
 ]

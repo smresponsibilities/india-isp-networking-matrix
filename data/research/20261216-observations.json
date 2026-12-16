@@ -195,6 +195,41 @@
       "scope": "Public tariff table lists package, term, speed, data description, OTT and total price; region filter values not recovered",
       "observed_on": "2026-12-16",
       "kind": "official"
+    },
+    {
+      "id": "jio-business-max",
+      "url": "https://www.jio.com/business/services/connectivity/business-broadband-max/",
+      "scope": "Business broadband up to 1 Gbps, public static IP, asymmetric speed; at 1 Gbps LAN static-IP port up to 200 Mbps; tariff widget empty",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "jio-business-line",
+      "url": "https://www.jio.com/business/services/connectivity/business-internet-line/",
+      "scope": "Business Internet Line advertises public static IP and burstable speed",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "jio-business-office",
+      "url": "https://www.jio.com/business/services/connectivity/high-speed-internet/",
+      "scope": "Office Internet advertises symmetric speeds and static IP, network feasibility required",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "jio-business-grownet",
+      "url": "https://www.jio.com/business/services/connectivity/grownet-solutions/",
+      "scope": "Managed business internet lists static IPv4 and IPv6 dual stack",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "jio-business-line-bridge",
+      "url": "https://www.jio.com/business/article/what-makes-business-internet-line-a-unique-leased-line-alternative/",
+      "scope": "Provider article documents bridge-mode IP provisioning for Business Internet Line",
+      "observed_on": "2026-12-16",
+      "kind": "official"
     }
   ],
   "records": [
@@ -7278,7 +7313,177 @@
         ]
       },
       "contradictions": []
+    },
+    {
+      "id": "jio-business-broadband-max",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Jio",
+        "state": null,
+        "city": null,
+        "pack": "Business Broadband Max (business service, not residential)",
+        "advertised_mbps": 1000,
+        "listed_price_inr": null,
+        "price_period": null,
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "AirFiber UBR network (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": true,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": "Asymmetric; 1 Gbps offer static IP LAN port capped at up to 200 Mbps; Wi-Fi up to 1 Gbps"
+      },
+      "evidence": {
+        "isp": [
+          "jio-business-max"
+        ],
+        "pack": [
+          "jio-business-max"
+        ],
+        "advertised_mbps": [
+          "jio-business-max"
+        ],
+        "static_ip": [
+          "jio-business-max"
+        ],
+        "typical_speed_claim": [
+          "jio-business-max"
+        ],
+        "access_technology": [
+          "jio-business-max"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "jio-business-internet-line",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Jio",
+        "state": null,
+        "city": null,
+        "pack": "Business Internet Line (business service)",
+        "advertised_mbps": null,
+        "listed_price_inr": null,
+        "price_period": null,
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": true,
+        "bridge_mode": true,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "jio-business-line"
+        ],
+        "pack": [
+          "jio-business-line"
+        ],
+        "static_ip": [
+          "jio-business-line"
+        ],
+        "bridge_mode": [
+          "jio-business-line-bridge"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "jio-business-office-internet",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Jio",
+        "state": null,
+        "city": null,
+        "pack": "Office Internet (business service)",
+        "advertised_mbps": null,
+        "listed_price_inr": null,
+        "price_period": null,
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": true,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": "Provider advertises symmetric upload/download; exact speeds and feasibility depend on offer"
+      },
+      "evidence": {
+        "isp": [
+          "jio-business-office"
+        ],
+        "pack": [
+          "jio-business-office"
+        ],
+        "static_ip": [
+          "jio-business-office"
+        ],
+        "typical_speed_claim": [
+          "jio-business-office"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "jio-business-grownet",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Jio",
+        "state": null,
+        "city": null,
+        "pack": "GrowNet managed business internet",
+        "advertised_mbps": null,
+        "listed_price_inr": null,
+        "price_period": null,
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": true,
+        "static_ip": true,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "jio-business-grownet"
+        ],
+        "pack": [
+          "jio-business-grownet"
+        ],
+        "static_ip": [
+          "jio-business-grownet"
+        ],
+        "ipv6": [
+          "jio-business-grownet"
+        ]
+      },
+      "contradictions": []
     }
   ],
-  "notes": "Sixteen distinct Hyderabad pack/speed offers from main tariff tables. Period, GST, exact address eligibility, upload and download independently specified, and network configuration remain unknown. Two explicit price conflicts are retained. The same page also has a 75 Mbps recommendation; not counted as a confirmed offer.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Excitel explicitly states same prices in all cities: four offers recorded once, not duplicated across cities. Its cards say both unavailable and available for 12 months; term eligibility unresolved. Tata Bengaluru prices are starting prices, period not normalized because prose is ambiguous. Chennai corroborates Mumbai tariffs without duplicate records.\nFourth expansion: SITI base fees are whole-term costs, not monthly equivalents. Published 100 Mbps 356-day offer shows base 4500 + GST 800 but total 5310; 50 Mbps 90-day offer shows base 1467 + GST 266 but total 1731. Preserve discrepancies, do not infer corrected payable total. Netplus availability varies by address; no duplicate city rows. Kerala Vision primary page unreadable; secondary source is a lead only.\nFifth expansion: Hathway's policy table is evidence of named FUP observations, not current retail eligibility. Hyderabad tariff URL contains Delhi content; no prices admitted from it. Generic policy text says 256 Kbps after threshold while named rows list other speeds; plan-specific listed values retained with discrepancy flagged in notes. Typical upload/download percentages are provider claims, not measurements.\nSixth expansion: Joint JioFiber/AirFiber offer pages repeat identical rates by city; two bundle observations only, technology unspecified. Connect tariff images not yet extracted. Airtel FUP 1 TB normalized to 1000 GB, original unit retained in source scope; no measurements.\nSeventh expansion: Sikka unlimited and capped offers have distinct price/speed/FUP combinations; GST exclusion documented for unlimited cards only. No independently measured speeds. I-ON prices absent in extracted text; BharatNet source inaccessible, both held as leads.\nEighth expansion: Alliance tariff table region and GST inclusion not recovered, so kept null. Language-only variants grouped; SME rows omitted; validity and total price retained without misleading monthly normalization. No public IP or FUP inference from unlimited wording."
+  "notes": "Sixteen distinct Hyderabad pack/speed offers from main tariff tables. Period, GST, exact address eligibility, upload and download independently specified, and network configuration remain unknown. Two explicit price conflicts are retained. The same page also has a 75 Mbps recommendation; not counted as a confirmed offer.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Excitel explicitly states same prices in all cities: four offers recorded once, not duplicated across cities. Its cards say both unavailable and available for 12 months; term eligibility unresolved. Tata Bengaluru prices are starting prices, period not normalized because prose is ambiguous. Chennai corroborates Mumbai tariffs without duplicate records.\nFourth expansion: SITI base fees are whole-term costs, not monthly equivalents. Published 100 Mbps 356-day offer shows base 4500 + GST 800 but total 5310; 50 Mbps 90-day offer shows base 1467 + GST 266 but total 1731. Preserve discrepancies, do not infer corrected payable total. Netplus availability varies by address; no duplicate city rows. Kerala Vision primary page unreadable; secondary source is a lead only.\nFifth expansion: Hathway's policy table is evidence of named FUP observations, not current retail eligibility. Hyderabad tariff URL contains Delhi content; no prices admitted from it. Generic policy text says 256 Kbps after threshold while named rows list other speeds; plan-specific listed values retained with discrepancy flagged in notes. Typical upload/download percentages are provider claims, not measurements.\nSixth expansion: Joint JioFiber/AirFiber offer pages repeat identical rates by city; two bundle observations only, technology unspecified. Connect tariff images not yet extracted. Airtel FUP 1 TB normalized to 1000 GB, original unit retained in source scope; no measurements.\nSeventh expansion: Sikka unlimited and capped offers have distinct price/speed/FUP combinations; GST exclusion documented for unlimited cards only. No independently measured speeds. I-ON prices absent in extracted text; BharatNet source inaccessible, both held as leads.\nEighth expansion: Alliance tariff table region and GST inclusion not recovered, so kept null. Language-only variants grouped; SME rows omitted; validity and total price retained without misleading monthly normalization. No public IP or FUP inference from unlimited wording.\nNinth expansion: Four business service observations are separate from residential plans and do not count as verified plan/circle tariffs. Business Broadband Max tariff widget returned no plans; exact prices unknown. No inference of home static IP from business documentation."
 }
