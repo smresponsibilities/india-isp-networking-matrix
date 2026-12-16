@@ -214,5 +214,29 @@
     "status": "under-review",
     "reason": "Punjab FTTH plan page; tariff images require separate extraction. Unknown fields remain under review.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sikkanet.com/index.aspx",
+    "status": "under-review",
+    "reason": "Lucknow advertised symmetric residential tariffs: eight unlimited offers and eight 30-day capped offers. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://i-on.in/broadband-plans/",
+    "status": "under-review",
+    "reason": "Bengaluru and Navi Mumbai speed and term selector; advertised no FUP, prices absent from extracted text. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.bharatnet.dot.gov.in/plans",
+    "status": "under-review",
+    "reason": "Government FTTH plans indexed; full page inaccessible on retrieval, retry before pricing. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://tariffnew.trai.gov.in/plans",
+    "status": "under-review",
+    "reason": "TRAI public tariff discovery portal; individual offers require extraction. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
   }
 ]

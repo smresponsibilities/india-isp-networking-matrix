@@ -160,6 +160,34 @@
       "scope": "Punjab FTTH plan page; tariff images require separate extraction",
       "observed_on": "2026-12-16",
       "kind": "official"
+    },
+    {
+      "id": "sikka-lucknow-plans",
+      "url": "https://www.sikkanet.com/index.aspx",
+      "scope": "Lucknow advertised symmetric residential tariffs: eight unlimited offers and eight 30-day capped offers",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "ion-plan-selector",
+      "url": "https://i-on.in/broadband-plans/",
+      "scope": "Bengaluru and Navi Mumbai speed and term selector; advertised no FUP, prices absent from extracted text",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "bharatnet-government-plans",
+      "url": "https://www.bharatnet.dot.gov.in/plans",
+      "scope": "Government FTTH plans indexed; full page inaccessible on retrieval, retry before pricing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "trai-tariff-portal",
+      "url": "https://tariffnew.trai.gov.in/plans",
+      "scope": "TRAI public tariff discovery portal; individual offers require extraction",
+      "observed_on": "2026-12-16",
+      "kind": "official"
     }
   ],
   "records": [
@@ -4731,7 +4759,1023 @@
         ]
       },
       "contradictions": []
+    },
+    {
+      "id": "sikka-lucknow-unlimited-40",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Sikka Broadband",
+        "state": "Uttar Pradesh",
+        "city": "Lucknow",
+        "pack": "Unlimited 40 Mbps",
+        "advertised_mbps": 40,
+        "listed_price_inr": 399,
+        "price_period": "month",
+        "gst_included": false,
+        "upload_mbps": 40,
+        "download_mbps": 40,
+        "access_technology": "Fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "sikka-lucknow-plans"
+        ],
+        "state": [
+          "sikka-lucknow-plans"
+        ],
+        "city": [
+          "sikka-lucknow-plans"
+        ],
+        "pack": [
+          "sikka-lucknow-plans"
+        ],
+        "advertised_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "listed_price_inr": [
+          "sikka-lucknow-plans"
+        ],
+        "price_period": [
+          "sikka-lucknow-plans"
+        ],
+        "gst_included": [
+          "sikka-lucknow-plans"
+        ],
+        "upload_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "download_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "access_technology": [
+          "sikka-lucknow-plans"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sikka-lucknow-unlimited-75",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Sikka Broadband",
+        "state": "Uttar Pradesh",
+        "city": "Lucknow",
+        "pack": "Unlimited 75 Mbps",
+        "advertised_mbps": 75,
+        "listed_price_inr": 499,
+        "price_period": "month",
+        "gst_included": false,
+        "upload_mbps": 75,
+        "download_mbps": 75,
+        "access_technology": "Fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "sikka-lucknow-plans"
+        ],
+        "state": [
+          "sikka-lucknow-plans"
+        ],
+        "city": [
+          "sikka-lucknow-plans"
+        ],
+        "pack": [
+          "sikka-lucknow-plans"
+        ],
+        "advertised_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "listed_price_inr": [
+          "sikka-lucknow-plans"
+        ],
+        "price_period": [
+          "sikka-lucknow-plans"
+        ],
+        "gst_included": [
+          "sikka-lucknow-plans"
+        ],
+        "upload_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "download_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "access_technology": [
+          "sikka-lucknow-plans"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sikka-lucknow-unlimited-150",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Sikka Broadband",
+        "state": "Uttar Pradesh",
+        "city": "Lucknow",
+        "pack": "Unlimited 150 Mbps",
+        "advertised_mbps": 150,
+        "listed_price_inr": 599,
+        "price_period": "month",
+        "gst_included": false,
+        "upload_mbps": 150,
+        "download_mbps": 150,
+        "access_technology": "Fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "sikka-lucknow-plans"
+        ],
+        "state": [
+          "sikka-lucknow-plans"
+        ],
+        "city": [
+          "sikka-lucknow-plans"
+        ],
+        "pack": [
+          "sikka-lucknow-plans"
+        ],
+        "advertised_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "listed_price_inr": [
+          "sikka-lucknow-plans"
+        ],
+        "price_period": [
+          "sikka-lucknow-plans"
+        ],
+        "gst_included": [
+          "sikka-lucknow-plans"
+        ],
+        "upload_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "download_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "access_technology": [
+          "sikka-lucknow-plans"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sikka-lucknow-unlimited-250",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Sikka Broadband",
+        "state": "Uttar Pradesh",
+        "city": "Lucknow",
+        "pack": "Unlimited 250 Mbps",
+        "advertised_mbps": 250,
+        "listed_price_inr": 799,
+        "price_period": "month",
+        "gst_included": false,
+        "upload_mbps": 250,
+        "download_mbps": 250,
+        "access_technology": "Fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "sikka-lucknow-plans"
+        ],
+        "state": [
+          "sikka-lucknow-plans"
+        ],
+        "city": [
+          "sikka-lucknow-plans"
+        ],
+        "pack": [
+          "sikka-lucknow-plans"
+        ],
+        "advertised_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "listed_price_inr": [
+          "sikka-lucknow-plans"
+        ],
+        "price_period": [
+          "sikka-lucknow-plans"
+        ],
+        "gst_included": [
+          "sikka-lucknow-plans"
+        ],
+        "upload_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "download_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "access_technology": [
+          "sikka-lucknow-plans"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sikka-lucknow-unlimited-400",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Sikka Broadband",
+        "state": "Uttar Pradesh",
+        "city": "Lucknow",
+        "pack": "Unlimited 400 Mbps",
+        "advertised_mbps": 400,
+        "listed_price_inr": 999,
+        "price_period": "month",
+        "gst_included": false,
+        "upload_mbps": 400,
+        "download_mbps": 400,
+        "access_technology": "Fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "sikka-lucknow-plans"
+        ],
+        "state": [
+          "sikka-lucknow-plans"
+        ],
+        "city": [
+          "sikka-lucknow-plans"
+        ],
+        "pack": [
+          "sikka-lucknow-plans"
+        ],
+        "advertised_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "listed_price_inr": [
+          "sikka-lucknow-plans"
+        ],
+        "price_period": [
+          "sikka-lucknow-plans"
+        ],
+        "gst_included": [
+          "sikka-lucknow-plans"
+        ],
+        "upload_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "download_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "access_technology": [
+          "sikka-lucknow-plans"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sikka-lucknow-unlimited-600",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Sikka Broadband",
+        "state": "Uttar Pradesh",
+        "city": "Lucknow",
+        "pack": "Unlimited 600 Mbps",
+        "advertised_mbps": 600,
+        "listed_price_inr": 1499,
+        "price_period": "month",
+        "gst_included": false,
+        "upload_mbps": 600,
+        "download_mbps": 600,
+        "access_technology": "Fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "sikka-lucknow-plans"
+        ],
+        "state": [
+          "sikka-lucknow-plans"
+        ],
+        "city": [
+          "sikka-lucknow-plans"
+        ],
+        "pack": [
+          "sikka-lucknow-plans"
+        ],
+        "advertised_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "listed_price_inr": [
+          "sikka-lucknow-plans"
+        ],
+        "price_period": [
+          "sikka-lucknow-plans"
+        ],
+        "gst_included": [
+          "sikka-lucknow-plans"
+        ],
+        "upload_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "download_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "access_technology": [
+          "sikka-lucknow-plans"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sikka-lucknow-unlimited-800",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Sikka Broadband",
+        "state": "Uttar Pradesh",
+        "city": "Lucknow",
+        "pack": "Unlimited 800 Mbps",
+        "advertised_mbps": 800,
+        "listed_price_inr": 2499,
+        "price_period": "month",
+        "gst_included": false,
+        "upload_mbps": 800,
+        "download_mbps": 800,
+        "access_technology": "Fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "sikka-lucknow-plans"
+        ],
+        "state": [
+          "sikka-lucknow-plans"
+        ],
+        "city": [
+          "sikka-lucknow-plans"
+        ],
+        "pack": [
+          "sikka-lucknow-plans"
+        ],
+        "advertised_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "listed_price_inr": [
+          "sikka-lucknow-plans"
+        ],
+        "price_period": [
+          "sikka-lucknow-plans"
+        ],
+        "gst_included": [
+          "sikka-lucknow-plans"
+        ],
+        "upload_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "download_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "access_technology": [
+          "sikka-lucknow-plans"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sikka-lucknow-unlimited-1000",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Sikka Broadband",
+        "state": "Uttar Pradesh",
+        "city": "Lucknow",
+        "pack": "Unlimited 1000 Mbps",
+        "advertised_mbps": 1000,
+        "listed_price_inr": 4999,
+        "price_period": "month",
+        "gst_included": false,
+        "upload_mbps": 1000,
+        "download_mbps": 1000,
+        "access_technology": "Fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "sikka-lucknow-plans"
+        ],
+        "state": [
+          "sikka-lucknow-plans"
+        ],
+        "city": [
+          "sikka-lucknow-plans"
+        ],
+        "pack": [
+          "sikka-lucknow-plans"
+        ],
+        "advertised_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "listed_price_inr": [
+          "sikka-lucknow-plans"
+        ],
+        "price_period": [
+          "sikka-lucknow-plans"
+        ],
+        "gst_included": [
+          "sikka-lucknow-plans"
+        ],
+        "upload_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "download_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "access_technology": [
+          "sikka-lucknow-plans"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sikka-lucknow-capped-499",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Sikka Broadband",
+        "state": "Uttar Pradesh",
+        "city": "Lucknow",
+        "pack": "SIKKA 499",
+        "advertised_mbps": 100,
+        "listed_price_inr": 499,
+        "price_period": "30 days",
+        "gst_included": null,
+        "upload_mbps": 100,
+        "download_mbps": 100,
+        "access_technology": "Fiber (provider description)",
+        "fup_gb": 300,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 2,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "sikka-lucknow-plans"
+        ],
+        "state": [
+          "sikka-lucknow-plans"
+        ],
+        "city": [
+          "sikka-lucknow-plans"
+        ],
+        "pack": [
+          "sikka-lucknow-plans"
+        ],
+        "advertised_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "listed_price_inr": [
+          "sikka-lucknow-plans"
+        ],
+        "price_period": [
+          "sikka-lucknow-plans"
+        ],
+        "upload_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "download_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "fup_gb": [
+          "sikka-lucknow-plans"
+        ],
+        "post_fup_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "access_technology": [
+          "sikka-lucknow-plans"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sikka-lucknow-capped-799",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Sikka Broadband",
+        "state": "Uttar Pradesh",
+        "city": "Lucknow",
+        "pack": "SIKKA 799",
+        "advertised_mbps": 125,
+        "listed_price_inr": 799,
+        "price_period": "30 days",
+        "gst_included": null,
+        "upload_mbps": 125,
+        "download_mbps": 125,
+        "access_technology": "Fiber (provider description)",
+        "fup_gb": 600,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 3,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "sikka-lucknow-plans"
+        ],
+        "state": [
+          "sikka-lucknow-plans"
+        ],
+        "city": [
+          "sikka-lucknow-plans"
+        ],
+        "pack": [
+          "sikka-lucknow-plans"
+        ],
+        "advertised_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "listed_price_inr": [
+          "sikka-lucknow-plans"
+        ],
+        "price_period": [
+          "sikka-lucknow-plans"
+        ],
+        "upload_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "download_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "fup_gb": [
+          "sikka-lucknow-plans"
+        ],
+        "post_fup_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "access_technology": [
+          "sikka-lucknow-plans"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sikka-lucknow-capped-999",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Sikka Broadband",
+        "state": "Uttar Pradesh",
+        "city": "Lucknow",
+        "pack": "SIKKA 999",
+        "advertised_mbps": 175,
+        "listed_price_inr": 999,
+        "price_period": "30 days",
+        "gst_included": null,
+        "upload_mbps": 175,
+        "download_mbps": 175,
+        "access_technology": "Fiber (provider description)",
+        "fup_gb": 1250,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 5,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "sikka-lucknow-plans"
+        ],
+        "state": [
+          "sikka-lucknow-plans"
+        ],
+        "city": [
+          "sikka-lucknow-plans"
+        ],
+        "pack": [
+          "sikka-lucknow-plans"
+        ],
+        "advertised_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "listed_price_inr": [
+          "sikka-lucknow-plans"
+        ],
+        "price_period": [
+          "sikka-lucknow-plans"
+        ],
+        "upload_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "download_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "fup_gb": [
+          "sikka-lucknow-plans"
+        ],
+        "post_fup_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "access_technology": [
+          "sikka-lucknow-plans"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sikka-lucknow-capped-1499",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Sikka Broadband",
+        "state": "Uttar Pradesh",
+        "city": "Lucknow",
+        "pack": "SIKKA 1499",
+        "advertised_mbps": 225,
+        "listed_price_inr": 1499,
+        "price_period": "30 days",
+        "gst_included": null,
+        "upload_mbps": 225,
+        "download_mbps": 225,
+        "access_technology": "Fiber (provider description)",
+        "fup_gb": 1500,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 5,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "sikka-lucknow-plans"
+        ],
+        "state": [
+          "sikka-lucknow-plans"
+        ],
+        "city": [
+          "sikka-lucknow-plans"
+        ],
+        "pack": [
+          "sikka-lucknow-plans"
+        ],
+        "advertised_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "listed_price_inr": [
+          "sikka-lucknow-plans"
+        ],
+        "price_period": [
+          "sikka-lucknow-plans"
+        ],
+        "upload_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "download_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "fup_gb": [
+          "sikka-lucknow-plans"
+        ],
+        "post_fup_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "access_technology": [
+          "sikka-lucknow-plans"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sikka-lucknow-capped-1999",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Sikka Broadband",
+        "state": "Uttar Pradesh",
+        "city": "Lucknow",
+        "pack": "SIKKA 1999",
+        "advertised_mbps": 275,
+        "listed_price_inr": 1999,
+        "price_period": "30 days",
+        "gst_included": null,
+        "upload_mbps": 275,
+        "download_mbps": 275,
+        "access_technology": "Fiber (provider description)",
+        "fup_gb": 2000,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 5,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "sikka-lucknow-plans"
+        ],
+        "state": [
+          "sikka-lucknow-plans"
+        ],
+        "city": [
+          "sikka-lucknow-plans"
+        ],
+        "pack": [
+          "sikka-lucknow-plans"
+        ],
+        "advertised_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "listed_price_inr": [
+          "sikka-lucknow-plans"
+        ],
+        "price_period": [
+          "sikka-lucknow-plans"
+        ],
+        "upload_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "download_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "fup_gb": [
+          "sikka-lucknow-plans"
+        ],
+        "post_fup_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "access_technology": [
+          "sikka-lucknow-plans"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sikka-lucknow-capped-2999",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Sikka Broadband",
+        "state": "Uttar Pradesh",
+        "city": "Lucknow",
+        "pack": "SIKKA 2999",
+        "advertised_mbps": 375,
+        "listed_price_inr": 2999,
+        "price_period": "30 days",
+        "gst_included": null,
+        "upload_mbps": 375,
+        "download_mbps": 375,
+        "access_technology": "Fiber (provider description)",
+        "fup_gb": 3000,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 8,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "sikka-lucknow-plans"
+        ],
+        "state": [
+          "sikka-lucknow-plans"
+        ],
+        "city": [
+          "sikka-lucknow-plans"
+        ],
+        "pack": [
+          "sikka-lucknow-plans"
+        ],
+        "advertised_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "listed_price_inr": [
+          "sikka-lucknow-plans"
+        ],
+        "price_period": [
+          "sikka-lucknow-plans"
+        ],
+        "upload_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "download_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "fup_gb": [
+          "sikka-lucknow-plans"
+        ],
+        "post_fup_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "access_technology": [
+          "sikka-lucknow-plans"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sikka-lucknow-capped-4999",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Sikka Broadband",
+        "state": "Uttar Pradesh",
+        "city": "Lucknow",
+        "pack": "SIKKA 4999",
+        "advertised_mbps": 500,
+        "listed_price_inr": 4999,
+        "price_period": "30 days",
+        "gst_included": null,
+        "upload_mbps": 500,
+        "download_mbps": 500,
+        "access_technology": "Fiber (provider description)",
+        "fup_gb": 5000,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 10,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "sikka-lucknow-plans"
+        ],
+        "state": [
+          "sikka-lucknow-plans"
+        ],
+        "city": [
+          "sikka-lucknow-plans"
+        ],
+        "pack": [
+          "sikka-lucknow-plans"
+        ],
+        "advertised_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "listed_price_inr": [
+          "sikka-lucknow-plans"
+        ],
+        "price_period": [
+          "sikka-lucknow-plans"
+        ],
+        "upload_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "download_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "fup_gb": [
+          "sikka-lucknow-plans"
+        ],
+        "post_fup_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "access_technology": [
+          "sikka-lucknow-plans"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sikka-lucknow-capped-9999",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Sikka Broadband",
+        "state": "Uttar Pradesh",
+        "city": "Lucknow",
+        "pack": "SIKKA 9999",
+        "advertised_mbps": 1000,
+        "listed_price_inr": 9999,
+        "price_period": "30 days",
+        "gst_included": null,
+        "upload_mbps": 1000,
+        "download_mbps": 1000,
+        "access_technology": "Fiber (provider description)",
+        "fup_gb": 5000,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 12,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "sikka-lucknow-plans"
+        ],
+        "state": [
+          "sikka-lucknow-plans"
+        ],
+        "city": [
+          "sikka-lucknow-plans"
+        ],
+        "pack": [
+          "sikka-lucknow-plans"
+        ],
+        "advertised_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "listed_price_inr": [
+          "sikka-lucknow-plans"
+        ],
+        "price_period": [
+          "sikka-lucknow-plans"
+        ],
+        "upload_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "download_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "fup_gb": [
+          "sikka-lucknow-plans"
+        ],
+        "post_fup_mbps": [
+          "sikka-lucknow-plans"
+        ],
+        "access_technology": [
+          "sikka-lucknow-plans"
+        ]
+      },
+      "contradictions": []
     }
   ],
-  "notes": "Sixteen distinct Hyderabad pack/speed offers from main tariff tables. Period, GST, exact address eligibility, upload and download independently specified, and network configuration remain unknown. Two explicit price conflicts are retained. The same page also has a 75 Mbps recommendation; not counted as a confirmed offer.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Excitel explicitly states same prices in all cities: four offers recorded once, not duplicated across cities. Its cards say both unavailable and available for 12 months; term eligibility unresolved. Tata Bengaluru prices are starting prices, period not normalized because prose is ambiguous. Chennai corroborates Mumbai tariffs without duplicate records.\nFourth expansion: SITI base fees are whole-term costs, not monthly equivalents. Published 100 Mbps 356-day offer shows base 4500 + GST 800 but total 5310; 50 Mbps 90-day offer shows base 1467 + GST 266 but total 1731. Preserve discrepancies, do not infer corrected payable total. Netplus availability varies by address; no duplicate city rows. Kerala Vision primary page unreadable; secondary source is a lead only.\nFifth expansion: Hathway's policy table is evidence of named FUP observations, not current retail eligibility. Hyderabad tariff URL contains Delhi content; no prices admitted from it. Generic policy text says 256 Kbps after threshold while named rows list other speeds; plan-specific listed values retained with discrepancy flagged in notes. Typical upload/download percentages are provider claims, not measurements.\nSixth expansion: Joint JioFiber/AirFiber offer pages repeat identical rates by city; two bundle observations only, technology unspecified. Connect tariff images not yet extracted. Airtel FUP 1 TB normalized to 1000 GB, original unit retained in source scope; no measurements."
+  "notes": "Sixteen distinct Hyderabad pack/speed offers from main tariff tables. Period, GST, exact address eligibility, upload and download independently specified, and network configuration remain unknown. Two explicit price conflicts are retained. The same page also has a 75 Mbps recommendation; not counted as a confirmed offer.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Excitel explicitly states same prices in all cities: four offers recorded once, not duplicated across cities. Its cards say both unavailable and available for 12 months; term eligibility unresolved. Tata Bengaluru prices are starting prices, period not normalized because prose is ambiguous. Chennai corroborates Mumbai tariffs without duplicate records.\nFourth expansion: SITI base fees are whole-term costs, not monthly equivalents. Published 100 Mbps 356-day offer shows base 4500 + GST 800 but total 5310; 50 Mbps 90-day offer shows base 1467 + GST 266 but total 1731. Preserve discrepancies, do not infer corrected payable total. Netplus availability varies by address; no duplicate city rows. Kerala Vision primary page unreadable; secondary source is a lead only.\nFifth expansion: Hathway's policy table is evidence of named FUP observations, not current retail eligibility. Hyderabad tariff URL contains Delhi content; no prices admitted from it. Generic policy text says 256 Kbps after threshold while named rows list other speeds; plan-specific listed values retained with discrepancy flagged in notes. Typical upload/download percentages are provider claims, not measurements.\nSixth expansion: Joint JioFiber/AirFiber offer pages repeat identical rates by city; two bundle observations only, technology unspecified. Connect tariff images not yet extracted. Airtel FUP 1 TB normalized to 1000 GB, original unit retained in source scope; no measurements.\nSeventh expansion: Sikka unlimited and capped offers have distinct price/speed/FUP combinations; GST exclusion documented for unlimited cards only. No independently measured speeds. I-ON prices absent in extracted text; BharatNet source inaccessible, both held as leads."
 }
