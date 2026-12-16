@@ -1,0 +1,767 @@
+{
+  "field_names": [
+    "isp",
+    "state",
+    "city",
+    "pack",
+    "advertised_mbps",
+    "listed_price_inr",
+    "price_period",
+    "gst_included",
+    "upload_mbps",
+    "download_mbps",
+    "access_technology",
+    "fup_gb",
+    "cgnat",
+    "public_ipv4",
+    "ipv6",
+    "static_ip",
+    "bridge_mode"
+  ],
+  "sources": [
+    {
+      "id": "act-hyd-tariff",
+      "url": "https://www.actcorp.in/broadband/hyderabad/broadband-plans",
+      "observed_on": "2026-12-16",
+      "scope": "Main pack tariff tables, recommendation table and installation FAQ",
+      "kind": "official"
+    }
+  ],
+  "records": [
+    {
+      "id": "act-hyderabad-performance-100",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "ACT Fibernet",
+        "state": null,
+        "city": "Hyderabad",
+        "pack": "Performance",
+        "advertised_mbps": 100,
+        "listed_price_inr": 599,
+        "price_period": null,
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "act-hyd-tariff"
+        ],
+        "city": [
+          "act-hyd-tariff"
+        ],
+        "pack": [
+          "act-hyd-tariff"
+        ],
+        "advertised_mbps": [
+          "act-hyd-tariff"
+        ],
+        "listed_price_inr": [
+          "act-hyd-tariff"
+        ],
+        "access_technology": [
+          "act-hyd-tariff"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "act-hyderabad-performance-200",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "ACT Fibernet",
+        "state": null,
+        "city": "Hyderabad",
+        "pack": "Performance",
+        "advertised_mbps": 200,
+        "listed_price_inr": 749,
+        "price_period": null,
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "act-hyd-tariff"
+        ],
+        "city": [
+          "act-hyd-tariff"
+        ],
+        "pack": [
+          "act-hyd-tariff"
+        ],
+        "advertised_mbps": [
+          "act-hyd-tariff"
+        ],
+        "listed_price_inr": [
+          "act-hyd-tariff"
+        ],
+        "access_technology": [
+          "act-hyd-tariff"
+        ]
+      },
+      "contradictions": [
+        {
+          "field": "listed_price_inr",
+          "value": 799,
+          "source_id": "act-hyd-tariff",
+          "context": "Same page recommendation table; term and reason for difference unknown"
+        }
+      ]
+    },
+    {
+      "id": "act-hyderabad-performance-300",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "ACT Fibernet",
+        "state": null,
+        "city": "Hyderabad",
+        "pack": "Performance",
+        "advertised_mbps": 300,
+        "listed_price_inr": 899,
+        "price_period": null,
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "act-hyd-tariff"
+        ],
+        "city": [
+          "act-hyd-tariff"
+        ],
+        "pack": [
+          "act-hyd-tariff"
+        ],
+        "advertised_mbps": [
+          "act-hyd-tariff"
+        ],
+        "listed_price_inr": [
+          "act-hyd-tariff"
+        ],
+        "access_technology": [
+          "act-hyd-tariff"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "act-hyderabad-performance-500",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "ACT Fibernet",
+        "state": null,
+        "city": "Hyderabad",
+        "pack": "Performance",
+        "advertised_mbps": 500,
+        "listed_price_inr": 1199,
+        "price_period": null,
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "act-hyd-tariff"
+        ],
+        "city": [
+          "act-hyd-tariff"
+        ],
+        "pack": [
+          "act-hyd-tariff"
+        ],
+        "advertised_mbps": [
+          "act-hyd-tariff"
+        ],
+        "listed_price_inr": [
+          "act-hyd-tariff"
+        ],
+        "access_technology": [
+          "act-hyd-tariff"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "act-hyderabad-performance-1000",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "ACT Fibernet",
+        "state": null,
+        "city": "Hyderabad",
+        "pack": "Performance",
+        "advertised_mbps": 1000,
+        "listed_price_inr": 2949,
+        "price_period": null,
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "act-hyd-tariff"
+        ],
+        "city": [
+          "act-hyd-tariff"
+        ],
+        "pack": [
+          "act-hyd-tariff"
+        ],
+        "advertised_mbps": [
+          "act-hyd-tariff"
+        ],
+        "listed_price_inr": [
+          "act-hyd-tariff"
+        ],
+        "access_technology": [
+          "act-hyd-tariff"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "act-hyderabad-starter-100",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "ACT Fibernet",
+        "state": null,
+        "city": "Hyderabad",
+        "pack": "Starter",
+        "advertised_mbps": 100,
+        "listed_price_inr": 699,
+        "price_period": null,
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "act-hyd-tariff"
+        ],
+        "city": [
+          "act-hyd-tariff"
+        ],
+        "pack": [
+          "act-hyd-tariff"
+        ],
+        "advertised_mbps": [
+          "act-hyd-tariff"
+        ],
+        "listed_price_inr": [
+          "act-hyd-tariff"
+        ],
+        "access_technology": [
+          "act-hyd-tariff"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "act-hyderabad-starter-200",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "ACT Fibernet",
+        "state": null,
+        "city": "Hyderabad",
+        "pack": "Starter",
+        "advertised_mbps": 200,
+        "listed_price_inr": 925,
+        "price_period": null,
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "act-hyd-tariff"
+        ],
+        "city": [
+          "act-hyd-tariff"
+        ],
+        "pack": [
+          "act-hyd-tariff"
+        ],
+        "advertised_mbps": [
+          "act-hyd-tariff"
+        ],
+        "listed_price_inr": [
+          "act-hyd-tariff"
+        ],
+        "access_technology": [
+          "act-hyd-tariff"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "act-hyderabad-starter-300",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "ACT Fibernet",
+        "state": null,
+        "city": "Hyderabad",
+        "pack": "Starter",
+        "advertised_mbps": 300,
+        "listed_price_inr": 1225,
+        "price_period": null,
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "act-hyd-tariff"
+        ],
+        "city": [
+          "act-hyd-tariff"
+        ],
+        "pack": [
+          "act-hyd-tariff"
+        ],
+        "advertised_mbps": [
+          "act-hyd-tariff"
+        ],
+        "listed_price_inr": [
+          "act-hyd-tariff"
+        ],
+        "access_technology": [
+          "act-hyd-tariff"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "act-hyderabad-starter-500",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "ACT Fibernet",
+        "state": null,
+        "city": "Hyderabad",
+        "pack": "Starter",
+        "advertised_mbps": 500,
+        "listed_price_inr": 2075,
+        "price_period": null,
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "act-hyd-tariff"
+        ],
+        "city": [
+          "act-hyd-tariff"
+        ],
+        "pack": [
+          "act-hyd-tariff"
+        ],
+        "advertised_mbps": [
+          "act-hyd-tariff"
+        ],
+        "listed_price_inr": [
+          "act-hyd-tariff"
+        ],
+        "access_technology": [
+          "act-hyd-tariff"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "act-hyderabad-value-100",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "ACT Fibernet",
+        "state": null,
+        "city": "Hyderabad",
+        "pack": "Value",
+        "advertised_mbps": 100,
+        "listed_price_inr": 749,
+        "price_period": null,
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "act-hyd-tariff"
+        ],
+        "city": [
+          "act-hyd-tariff"
+        ],
+        "pack": [
+          "act-hyd-tariff"
+        ],
+        "advertised_mbps": [
+          "act-hyd-tariff"
+        ],
+        "listed_price_inr": [
+          "act-hyd-tariff"
+        ],
+        "access_technology": [
+          "act-hyd-tariff"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "act-hyderabad-value-300",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "ACT Fibernet",
+        "state": null,
+        "city": "Hyderabad",
+        "pack": "Value",
+        "advertised_mbps": 300,
+        "listed_price_inr": 1299,
+        "price_period": null,
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "act-hyd-tariff"
+        ],
+        "city": [
+          "act-hyd-tariff"
+        ],
+        "pack": [
+          "act-hyd-tariff"
+        ],
+        "advertised_mbps": [
+          "act-hyd-tariff"
+        ],
+        "listed_price_inr": [
+          "act-hyd-tariff"
+        ],
+        "access_technology": [
+          "act-hyd-tariff"
+        ]
+      },
+      "contradictions": [
+        {
+          "field": "listed_price_inr",
+          "value": 949,
+          "source_id": "act-hyd-tariff",
+          "context": "Same page recommendation table; term and reason for difference unknown"
+        }
+      ]
+    },
+    {
+      "id": "act-hyderabad-value-500",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "ACT Fibernet",
+        "state": null,
+        "city": "Hyderabad",
+        "pack": "Value",
+        "advertised_mbps": 500,
+        "listed_price_inr": 2149,
+        "price_period": null,
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "act-hyd-tariff"
+        ],
+        "city": [
+          "act-hyd-tariff"
+        ],
+        "pack": [
+          "act-hyd-tariff"
+        ],
+        "advertised_mbps": [
+          "act-hyd-tariff"
+        ],
+        "listed_price_inr": [
+          "act-hyd-tariff"
+        ],
+        "access_technology": [
+          "act-hyd-tariff"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "act-hyderabad-power-100",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "ACT Fibernet",
+        "state": null,
+        "city": "Hyderabad",
+        "pack": "Power",
+        "advertised_mbps": 100,
+        "listed_price_inr": 899,
+        "price_period": null,
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "act-hyd-tariff"
+        ],
+        "city": [
+          "act-hyd-tariff"
+        ],
+        "pack": [
+          "act-hyd-tariff"
+        ],
+        "advertised_mbps": [
+          "act-hyd-tariff"
+        ],
+        "listed_price_inr": [
+          "act-hyd-tariff"
+        ],
+        "access_technology": [
+          "act-hyd-tariff"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "act-hyderabad-power-200",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "ACT Fibernet",
+        "state": null,
+        "city": "Hyderabad",
+        "pack": "Power",
+        "advertised_mbps": 200,
+        "listed_price_inr": 1099,
+        "price_period": null,
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "act-hyd-tariff"
+        ],
+        "city": [
+          "act-hyd-tariff"
+        ],
+        "pack": [
+          "act-hyd-tariff"
+        ],
+        "advertised_mbps": [
+          "act-hyd-tariff"
+        ],
+        "listed_price_inr": [
+          "act-hyd-tariff"
+        ],
+        "access_technology": [
+          "act-hyd-tariff"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "act-hyderabad-power-300",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "ACT Fibernet",
+        "state": null,
+        "city": "Hyderabad",
+        "pack": "Power",
+        "advertised_mbps": 300,
+        "listed_price_inr": 1399,
+        "price_period": null,
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "act-hyd-tariff"
+        ],
+        "city": [
+          "act-hyd-tariff"
+        ],
+        "pack": [
+          "act-hyd-tariff"
+        ],
+        "advertised_mbps": [
+          "act-hyd-tariff"
+        ],
+        "listed_price_inr": [
+          "act-hyd-tariff"
+        ],
+        "access_technology": [
+          "act-hyd-tariff"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "act-hyderabad-power-500",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "ACT Fibernet",
+        "state": null,
+        "city": "Hyderabad",
+        "pack": "Power",
+        "advertised_mbps": 500,
+        "listed_price_inr": 2249,
+        "price_period": null,
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "act-hyd-tariff"
+        ],
+        "city": [
+          "act-hyd-tariff"
+        ],
+        "pack": [
+          "act-hyd-tariff"
+        ],
+        "advertised_mbps": [
+          "act-hyd-tariff"
+        ],
+        "listed_price_inr": [
+          "act-hyd-tariff"
+        ],
+        "access_technology": [
+          "act-hyd-tariff"
+        ]
+      },
+      "contradictions": []
+    }
+  ],
+  "notes": "Sixteen distinct Hyderabad pack/speed offers from main tariff tables. Period, GST, exact address eligibility, upload and download independently specified, and network configuration remain unknown. Two explicit price conflicts are retained. The same page also has a 75 Mbps recommendation; not counted as a confirmed offer."
+}
