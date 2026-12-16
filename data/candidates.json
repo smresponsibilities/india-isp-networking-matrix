@@ -88,5 +88,11 @@
     "status": "under-review",
     "reason": "Hathway Hyderabad official landing page reviewed 2026-12-16 advertises up to 200 Mbps and starting INR 525; billing period, exact plan-price mapping, FUP and taxes not established from headline. Page also mentions INR 99 plus taxes from third month; applicability needs confirmation. Distinct main official page https://www.hathway.com/Broadband/HomeBroadband/Hyderabad advertises up to 300 Mbps. Verify active plans by address, CGNAT, IPv6, upload and latency; no network measurement.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://keralavisionisp.com/broadband-plans",
+    "status": "under-review",
+    "reason": "Kerala Vision Broadband official search-index snapshot advertises INR 399 for 30 days and up to 40 Mbps, crawl within 3 days of 2026-12-16. Direct official page returned no readable text; tariff mapping requires independent confirmation. GST, FUP, address eligibility, upload, CGNAT, IPv6 and latency unknown; no network test.",
+    "checked_on": "2026-12-16"
   }
 ]
