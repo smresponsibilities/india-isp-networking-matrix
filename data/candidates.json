@@ -106,5 +106,23 @@
     "status": "under-review",
     "reason": "PeeringDB identifies ACT Fibernet (Atria Convergence Technologies) AS24309. Network identity only, no inference of customer public IP, routes or latency.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.airtel.in/plans/broadband/mumbai/",
+    "status": "under-review",
+    "reason": "Mumbai tariff table lists eight distinct monthly offers: INR 499/40 Mbps, 699/40, 799/100, 899/100, 999/100, 1199/100, 1599/300, 3999/1024. GST extra; bundle variants retained, not duplicated by locality. Upload, FUP, CGNAT and eligibility unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.jio.com/selfcare/recharge/fiber/?entrysource=Fiberpage+header",
+    "status": "under-review",
+    "reason": "JioFiber recharge FAQ describes 399/30 Mbps, 699/100, 999/150, 1499/300. The comparison widget could not be extracted as full text. Do not assume circle applicability or upload symmetry from this FAQ.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.jio.com/selfcare/plans/fiber/fiber-postpaid-plans-home/",
+    "status": "under-review",
+    "reason": "Official JioFiber existing-user postpaid page retrieved; dynamic tariff table absent in extracted text. Retry rather than infer values from snippets.",
+    "checked_on": "2026-12-16"
   }
 ]

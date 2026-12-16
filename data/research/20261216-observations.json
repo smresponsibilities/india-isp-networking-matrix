@@ -25,6 +25,27 @@
       "observed_on": "2026-12-16",
       "scope": "Main pack tariff tables, recommendation table and installation FAQ",
       "kind": "official"
+    },
+    {
+      "id": "airtel-mumbai-tariffs",
+      "url": "https://www.airtel.in/plans/broadband/mumbai/",
+      "scope": "Eight distinct displayed Mumbai tariffs, GST excluded, advertised speeds",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "jio-recharge-faq",
+      "url": "https://www.jio.com/selfcare/recharge/fiber/?entrysource=Fiberpage+header",
+      "scope": "Public prepaid recharge FAQ: plan prices and speeds; exact circle applicability not provided",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "jio-postpaid-page",
+      "url": "https://www.jio.com/selfcare/plans/fiber/fiber-postpaid-plans-home/",
+      "scope": "Existing-user postpaid page; dynamic plan table not available in opened text",
+      "observed_on": "2026-12-16",
+      "kind": "official"
     }
   ],
   "records": [
@@ -761,7 +782,613 @@
         ]
       },
       "contradictions": []
+    },
+    {
+      "id": "airtel-mumbai-499",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Airtel",
+        "state": "Maharashtra",
+        "city": "Mumbai",
+        "pack": "Internet",
+        "advertised_mbps": 40,
+        "listed_price_inr": 499,
+        "price_period": "month",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "Xstream Fiber (provider page)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "airtel-mumbai-tariffs"
+        ],
+        "state": [
+          "airtel-mumbai-tariffs"
+        ],
+        "city": [
+          "airtel-mumbai-tariffs"
+        ],
+        "pack": [
+          "airtel-mumbai-tariffs"
+        ],
+        "advertised_mbps": [
+          "airtel-mumbai-tariffs"
+        ],
+        "listed_price_inr": [
+          "airtel-mumbai-tariffs"
+        ],
+        "price_period": [
+          "airtel-mumbai-tariffs"
+        ],
+        "gst_included": [
+          "airtel-mumbai-tariffs"
+        ],
+        "access_technology": [
+          "airtel-mumbai-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "airtel-mumbai-699",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Airtel",
+        "state": "Maharashtra",
+        "city": "Mumbai",
+        "pack": "TV bundle",
+        "advertised_mbps": 40,
+        "listed_price_inr": 699,
+        "price_period": "month",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "Xstream Fiber (provider page)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "airtel-mumbai-tariffs"
+        ],
+        "state": [
+          "airtel-mumbai-tariffs"
+        ],
+        "city": [
+          "airtel-mumbai-tariffs"
+        ],
+        "pack": [
+          "airtel-mumbai-tariffs"
+        ],
+        "advertised_mbps": [
+          "airtel-mumbai-tariffs"
+        ],
+        "listed_price_inr": [
+          "airtel-mumbai-tariffs"
+        ],
+        "price_period": [
+          "airtel-mumbai-tariffs"
+        ],
+        "gst_included": [
+          "airtel-mumbai-tariffs"
+        ],
+        "access_technology": [
+          "airtel-mumbai-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "airtel-mumbai-799",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Airtel",
+        "state": "Maharashtra",
+        "city": "Mumbai",
+        "pack": "Internet",
+        "advertised_mbps": 100,
+        "listed_price_inr": 799,
+        "price_period": "month",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "Xstream Fiber (provider page)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "airtel-mumbai-tariffs"
+        ],
+        "state": [
+          "airtel-mumbai-tariffs"
+        ],
+        "city": [
+          "airtel-mumbai-tariffs"
+        ],
+        "pack": [
+          "airtel-mumbai-tariffs"
+        ],
+        "advertised_mbps": [
+          "airtel-mumbai-tariffs"
+        ],
+        "listed_price_inr": [
+          "airtel-mumbai-tariffs"
+        ],
+        "price_period": [
+          "airtel-mumbai-tariffs"
+        ],
+        "gst_included": [
+          "airtel-mumbai-tariffs"
+        ],
+        "access_technology": [
+          "airtel-mumbai-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "airtel-mumbai-899",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Airtel",
+        "state": "Maharashtra",
+        "city": "Mumbai",
+        "pack": "TV bundle",
+        "advertised_mbps": 100,
+        "listed_price_inr": 899,
+        "price_period": "month",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "Xstream Fiber (provider page)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "airtel-mumbai-tariffs"
+        ],
+        "state": [
+          "airtel-mumbai-tariffs"
+        ],
+        "city": [
+          "airtel-mumbai-tariffs"
+        ],
+        "pack": [
+          "airtel-mumbai-tariffs"
+        ],
+        "advertised_mbps": [
+          "airtel-mumbai-tariffs"
+        ],
+        "listed_price_inr": [
+          "airtel-mumbai-tariffs"
+        ],
+        "price_period": [
+          "airtel-mumbai-tariffs"
+        ],
+        "gst_included": [
+          "airtel-mumbai-tariffs"
+        ],
+        "access_technology": [
+          "airtel-mumbai-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "airtel-mumbai-999",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Airtel",
+        "state": "Maharashtra",
+        "city": "Mumbai",
+        "pack": "OTT bundle",
+        "advertised_mbps": 100,
+        "listed_price_inr": 999,
+        "price_period": "month",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "Xstream Fiber (provider page)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "airtel-mumbai-tariffs"
+        ],
+        "state": [
+          "airtel-mumbai-tariffs"
+        ],
+        "city": [
+          "airtel-mumbai-tariffs"
+        ],
+        "pack": [
+          "airtel-mumbai-tariffs"
+        ],
+        "advertised_mbps": [
+          "airtel-mumbai-tariffs"
+        ],
+        "listed_price_inr": [
+          "airtel-mumbai-tariffs"
+        ],
+        "price_period": [
+          "airtel-mumbai-tariffs"
+        ],
+        "gst_included": [
+          "airtel-mumbai-tariffs"
+        ],
+        "access_technology": [
+          "airtel-mumbai-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "airtel-mumbai-1199",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Airtel",
+        "state": "Maharashtra",
+        "city": "Mumbai",
+        "pack": "TV and OTT bundle",
+        "advertised_mbps": 100,
+        "listed_price_inr": 1199,
+        "price_period": "month",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "Xstream Fiber (provider page)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "airtel-mumbai-tariffs"
+        ],
+        "state": [
+          "airtel-mumbai-tariffs"
+        ],
+        "city": [
+          "airtel-mumbai-tariffs"
+        ],
+        "pack": [
+          "airtel-mumbai-tariffs"
+        ],
+        "advertised_mbps": [
+          "airtel-mumbai-tariffs"
+        ],
+        "listed_price_inr": [
+          "airtel-mumbai-tariffs"
+        ],
+        "price_period": [
+          "airtel-mumbai-tariffs"
+        ],
+        "gst_included": [
+          "airtel-mumbai-tariffs"
+        ],
+        "access_technology": [
+          "airtel-mumbai-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "airtel-mumbai-1599",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Airtel",
+        "state": "Maharashtra",
+        "city": "Mumbai",
+        "pack": "TV bundle",
+        "advertised_mbps": 300,
+        "listed_price_inr": 1599,
+        "price_period": "month",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "Xstream Fiber (provider page)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "airtel-mumbai-tariffs"
+        ],
+        "state": [
+          "airtel-mumbai-tariffs"
+        ],
+        "city": [
+          "airtel-mumbai-tariffs"
+        ],
+        "pack": [
+          "airtel-mumbai-tariffs"
+        ],
+        "advertised_mbps": [
+          "airtel-mumbai-tariffs"
+        ],
+        "listed_price_inr": [
+          "airtel-mumbai-tariffs"
+        ],
+        "price_period": [
+          "airtel-mumbai-tariffs"
+        ],
+        "gst_included": [
+          "airtel-mumbai-tariffs"
+        ],
+        "access_technology": [
+          "airtel-mumbai-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "airtel-mumbai-3999",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Airtel",
+        "state": "Maharashtra",
+        "city": "Mumbai",
+        "pack": "TV bundle",
+        "advertised_mbps": 1024,
+        "listed_price_inr": 3999,
+        "price_period": "month",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "Xstream Fiber (provider page)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "airtel-mumbai-tariffs"
+        ],
+        "state": [
+          "airtel-mumbai-tariffs"
+        ],
+        "city": [
+          "airtel-mumbai-tariffs"
+        ],
+        "pack": [
+          "airtel-mumbai-tariffs"
+        ],
+        "advertised_mbps": [
+          "airtel-mumbai-tariffs"
+        ],
+        "listed_price_inr": [
+          "airtel-mumbai-tariffs"
+        ],
+        "price_period": [
+          "airtel-mumbai-tariffs"
+        ],
+        "gst_included": [
+          "airtel-mumbai-tariffs"
+        ],
+        "access_technology": [
+          "airtel-mumbai-tariffs"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "jiofiber-prepaid-399",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "JioFiber",
+        "state": null,
+        "city": null,
+        "pack": "Prepaid recharge",
+        "advertised_mbps": 30,
+        "listed_price_inr": 399,
+        "price_period": null,
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "Fiber (provider product)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "jio-recharge-faq"
+        ],
+        "pack": [
+          "jio-recharge-faq"
+        ],
+        "advertised_mbps": [
+          "jio-recharge-faq"
+        ],
+        "listed_price_inr": [
+          "jio-recharge-faq"
+        ],
+        "access_technology": [
+          "jio-recharge-faq"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "jiofiber-prepaid-699",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "JioFiber",
+        "state": null,
+        "city": null,
+        "pack": "Prepaid recharge",
+        "advertised_mbps": 100,
+        "listed_price_inr": 699,
+        "price_period": "month",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "Fiber (provider product)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "jio-recharge-faq"
+        ],
+        "pack": [
+          "jio-recharge-faq"
+        ],
+        "advertised_mbps": [
+          "jio-recharge-faq"
+        ],
+        "listed_price_inr": [
+          "jio-recharge-faq"
+        ],
+        "access_technology": [
+          "jio-recharge-faq"
+        ],
+        "price_period": [
+          "jio-recharge-faq"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "jiofiber-prepaid-999",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "JioFiber",
+        "state": null,
+        "city": null,
+        "pack": "Prepaid recharge",
+        "advertised_mbps": 150,
+        "listed_price_inr": 999,
+        "price_period": null,
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "Fiber (provider product)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "jio-recharge-faq"
+        ],
+        "pack": [
+          "jio-recharge-faq"
+        ],
+        "advertised_mbps": [
+          "jio-recharge-faq"
+        ],
+        "listed_price_inr": [
+          "jio-recharge-faq"
+        ],
+        "access_technology": [
+          "jio-recharge-faq"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "jiofiber-prepaid-1499",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "JioFiber",
+        "state": null,
+        "city": null,
+        "pack": "Prepaid recharge",
+        "advertised_mbps": 300,
+        "listed_price_inr": 1499,
+        "price_period": "30 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "Fiber (provider product)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "jio-recharge-faq"
+        ],
+        "pack": [
+          "jio-recharge-faq"
+        ],
+        "advertised_mbps": [
+          "jio-recharge-faq"
+        ],
+        "listed_price_inr": [
+          "jio-recharge-faq"
+        ],
+        "access_technology": [
+          "jio-recharge-faq"
+        ],
+        "price_period": [
+          "jio-recharge-faq"
+        ]
+      },
+      "contradictions": []
     }
   ],
-  "notes": "Sixteen distinct Hyderabad pack/speed offers from main tariff tables. Period, GST, exact address eligibility, upload and download independently specified, and network configuration remain unknown. Two explicit price conflicts are retained. The same page also has a 75 Mbps recommendation; not counted as a confirmed offer."
+  "notes": "Sixteen distinct Hyderabad pack/speed offers from main tariff tables. Period, GST, exact address eligibility, upload and download independently specified, and network configuration remain unknown. Two explicit price conflicts are retained. The same page also has a 75 Mbps recommendation; not counted as a confirmed offer.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null."
 }
