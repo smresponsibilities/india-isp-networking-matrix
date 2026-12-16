@@ -30,16 +30,20 @@ def discover(api, repo, base):
             number = row["number"]
             head = row["head"]["sha"]
             target = row["base"]
+            target_sha = target["sha"]
             valid = (type(number) is int and 0 < number < 2**31 and number not in seen
                      and isinstance(head, str) and SHA.fullmatch(head)
+                     and isinstance(target_sha, str) and SHA.fullmatch(target_sha)
                      and row["state"] == "open" and target["ref"] == "main"
-                     and target["repo"]["full_name"].lower() == repo.lower()
-                     and target["sha"] == base)
+                     and target["repo"]["full_name"].lower() == repo.lower())
         except (TypeError, KeyError, AttributeError):
             valid = False
+            target_sha = None
         if not valid:
-            raise Unavailable("Invalid or stale PR identity; rerun refresh")
+            raise Unavailable("Invalid PR identity; rerun refresh")
         seen.add(number)
+        if target_sha != base:
+            continue
         result.append({"number": number, "base": base, "head": head})
     current()
     return {"include": sorted(result, key=lambda row: row["number"])}
