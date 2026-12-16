@@ -154,5 +154,11 @@
     "status": "under-review",
     "reason": "Mach1 official residential tariff retrieved 2026-12-16: Mumbai/Maharashtra/Goa coverage claims; 30-day 60/100/200/300/500 Mbps and 1 Gbps advertised INR 499/599/799/899/999/1999 respectively before 18% GST. Residential FUP 5120 GB/month then 10 Mbps. Gold plans selected cities only; 180/360-day prepaid variants separate. Address eligibility, symmetric throughput, CGNAT, IPv6, static IP and measured latency unknown; no network measurement.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.nextracommunications.com/",
+    "status": "under-review",
+    "reason": "Nextra Fiberbolt official new-activation tariffs: 30-day 300 Mbps INR 799 + GST = 942.82, 400 Mbps INR 1099 + GST = 1296.82, 500 Mbps INR 1499 + GST = 1768.82. Quarterly and half-yearly terms also offered; advertised unlimited high-speed data. Address eligibility, installation fees, post-promotion rates, FUP details, upload speed, IPv6, CGNAT, public IP and latency unknown; no network test.",
+    "checked_on": "2026-12-16"
   }
 ]
