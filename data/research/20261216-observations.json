@@ -46,6 +46,34 @@
       "scope": "Existing-user postpaid page; dynamic plan table not available in opened text",
       "observed_on": "2026-12-16",
       "kind": "official"
+    },
+    {
+      "id": "tata-bengaluru",
+      "url": "https://www.tataplayfiber.com/broadband-plans/bengaluru",
+      "scope": "Provider plan descriptions, starting prices and claimed upload/download symmetry; price period ambiguous",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "excitel-hyd",
+      "url": "https://www.excitel.com/broadband-plans/hyderabad/",
+      "scope": "Nationally uniform comparison tariff and Hyderabad page; displayed availability wording contradictory",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "airtel-chennai",
+      "url": "https://www.airtel.in/plans/broadband/chennai/",
+      "scope": "City-level tariff cards corroborate existing Mumbai prices; avoid duplicate offers",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "excitel-national",
+      "url": "https://www.excitel.com/broadband-plans/",
+      "scope": "National comparison tariff and commitment discounts",
+      "observed_on": "2026-12-16",
+      "kind": "official"
     }
   ],
   "records": [
@@ -1388,7 +1416,556 @@
         ]
       },
       "contradictions": []
+    },
+    {
+      "id": "tata-bengaluru-lite-fiber",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Tata Play Fiber",
+        "state": "Karnataka",
+        "city": "Bengaluru",
+        "pack": "lite-fiber",
+        "advertised_mbps": 50,
+        "listed_price_inr": 699,
+        "price_period": null,
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "Fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "tata-bengaluru"
+        ],
+        "state": [
+          "tata-bengaluru"
+        ],
+        "city": [
+          "tata-bengaluru"
+        ],
+        "pack": [
+          "tata-bengaluru"
+        ],
+        "advertised_mbps": [
+          "tata-bengaluru"
+        ],
+        "listed_price_inr": [
+          "tata-bengaluru"
+        ],
+        "gst_included": [
+          "tata-bengaluru"
+        ],
+        "access_technology": [
+          "tata-bengaluru"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tata-bengaluru-lite-ott",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Tata Play Fiber",
+        "state": "Karnataka",
+        "city": "Bengaluru",
+        "pack": "lite-ott",
+        "advertised_mbps": 50,
+        "listed_price_inr": 950,
+        "price_period": null,
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "Fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "tata-bengaluru"
+        ],
+        "state": [
+          "tata-bengaluru"
+        ],
+        "city": [
+          "tata-bengaluru"
+        ],
+        "pack": [
+          "tata-bengaluru"
+        ],
+        "advertised_mbps": [
+          "tata-bengaluru"
+        ],
+        "listed_price_inr": [
+          "tata-bengaluru"
+        ],
+        "gst_included": [
+          "tata-bengaluru"
+        ],
+        "access_technology": [
+          "tata-bengaluru"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tata-bengaluru-prime",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Tata Play Fiber",
+        "state": "Karnataka",
+        "city": "Bengaluru",
+        "pack": "prime",
+        "advertised_mbps": 100,
+        "listed_price_inr": 900,
+        "price_period": null,
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "Fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "tata-bengaluru"
+        ],
+        "state": [
+          "tata-bengaluru"
+        ],
+        "city": [
+          "tata-bengaluru"
+        ],
+        "pack": [
+          "tata-bengaluru"
+        ],
+        "advertised_mbps": [
+          "tata-bengaluru"
+        ],
+        "listed_price_inr": [
+          "tata-bengaluru"
+        ],
+        "gst_included": [
+          "tata-bengaluru"
+        ],
+        "access_technology": [
+          "tata-bengaluru"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tata-bengaluru-mega-200",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Tata Play Fiber",
+        "state": "Karnataka",
+        "city": "Bengaluru",
+        "pack": "mega-200",
+        "advertised_mbps": 200,
+        "listed_price_inr": 1100,
+        "price_period": null,
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "Fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "tata-bengaluru"
+        ],
+        "state": [
+          "tata-bengaluru"
+        ],
+        "city": [
+          "tata-bengaluru"
+        ],
+        "pack": [
+          "tata-bengaluru"
+        ],
+        "advertised_mbps": [
+          "tata-bengaluru"
+        ],
+        "listed_price_inr": [
+          "tata-bengaluru"
+        ],
+        "gst_included": [
+          "tata-bengaluru"
+        ],
+        "access_technology": [
+          "tata-bengaluru"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tata-bengaluru-mega-300",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Tata Play Fiber",
+        "state": "Karnataka",
+        "city": "Bengaluru",
+        "pack": "mega-300",
+        "advertised_mbps": 300,
+        "listed_price_inr": 1600,
+        "price_period": null,
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "Fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "tata-bengaluru"
+        ],
+        "state": [
+          "tata-bengaluru"
+        ],
+        "city": [
+          "tata-bengaluru"
+        ],
+        "pack": [
+          "tata-bengaluru"
+        ],
+        "advertised_mbps": [
+          "tata-bengaluru"
+        ],
+        "listed_price_inr": [
+          "tata-bengaluru"
+        ],
+        "gst_included": [
+          "tata-bengaluru"
+        ],
+        "access_technology": [
+          "tata-bengaluru"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tata-bengaluru-giga",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Tata Play Fiber",
+        "state": "Karnataka",
+        "city": "Bengaluru",
+        "pack": "giga",
+        "advertised_mbps": 500,
+        "listed_price_inr": 2700,
+        "price_period": null,
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "Fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "tata-bengaluru"
+        ],
+        "state": [
+          "tata-bengaluru"
+        ],
+        "city": [
+          "tata-bengaluru"
+        ],
+        "pack": [
+          "tata-bengaluru"
+        ],
+        "advertised_mbps": [
+          "tata-bengaluru"
+        ],
+        "listed_price_inr": [
+          "tata-bengaluru"
+        ],
+        "gst_included": [
+          "tata-bengaluru"
+        ],
+        "access_technology": [
+          "tata-bengaluru"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tata-bengaluru-ultra",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Tata Play Fiber",
+        "state": "Karnataka",
+        "city": "Bengaluru",
+        "pack": "ultra",
+        "advertised_mbps": 1000,
+        "listed_price_inr": 4200,
+        "price_period": null,
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "Fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "tata-bengaluru"
+        ],
+        "state": [
+          "tata-bengaluru"
+        ],
+        "city": [
+          "tata-bengaluru"
+        ],
+        "pack": [
+          "tata-bengaluru"
+        ],
+        "advertised_mbps": [
+          "tata-bengaluru"
+        ],
+        "listed_price_inr": [
+          "tata-bengaluru"
+        ],
+        "gst_included": [
+          "tata-bengaluru"
+        ],
+        "access_technology": [
+          "tata-bengaluru"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "excitel-national-wifi-200",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Excitel",
+        "state": null,
+        "city": null,
+        "pack": "wifi-200",
+        "advertised_mbps": 200,
+        "listed_price_inr": 466,
+        "price_period": "monthly equivalent, 12-month upfront term",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "Fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "excitel-hyd"
+        ],
+        "pack": [
+          "excitel-hyd"
+        ],
+        "advertised_mbps": [
+          "excitel-hyd"
+        ],
+        "listed_price_inr": [
+          "excitel-hyd"
+        ],
+        "price_period": [
+          "excitel-hyd"
+        ],
+        "gst_included": [
+          "excitel-hyd"
+        ],
+        "access_technology": [
+          "excitel-hyd"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "excitel-national-wifi-300",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Excitel",
+        "state": null,
+        "city": null,
+        "pack": "wifi-300",
+        "advertised_mbps": 300,
+        "listed_price_inr": 516,
+        "price_period": "monthly equivalent, 12-month upfront term",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "Fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "excitel-hyd"
+        ],
+        "pack": [
+          "excitel-hyd"
+        ],
+        "advertised_mbps": [
+          "excitel-hyd"
+        ],
+        "listed_price_inr": [
+          "excitel-hyd"
+        ],
+        "price_period": [
+          "excitel-hyd"
+        ],
+        "gst_included": [
+          "excitel-hyd"
+        ],
+        "access_technology": [
+          "excitel-hyd"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "excitel-national-ott-200",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Excitel",
+        "state": null,
+        "city": null,
+        "pack": "ott-200",
+        "advertised_mbps": 200,
+        "listed_price_inr": 699,
+        "price_period": "monthly equivalent, 12-month upfront term",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "Fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "excitel-hyd"
+        ],
+        "pack": [
+          "excitel-hyd"
+        ],
+        "advertised_mbps": [
+          "excitel-hyd"
+        ],
+        "listed_price_inr": [
+          "excitel-hyd"
+        ],
+        "price_period": [
+          "excitel-hyd"
+        ],
+        "gst_included": [
+          "excitel-hyd"
+        ],
+        "access_technology": [
+          "excitel-hyd"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "excitel-national-ott-300",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Excitel",
+        "state": null,
+        "city": null,
+        "pack": "ott-300",
+        "advertised_mbps": 300,
+        "listed_price_inr": 724,
+        "price_period": "monthly equivalent, 12-month upfront term",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "Fiber (provider description)",
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null
+      },
+      "evidence": {
+        "isp": [
+          "excitel-hyd"
+        ],
+        "pack": [
+          "excitel-hyd"
+        ],
+        "advertised_mbps": [
+          "excitel-hyd"
+        ],
+        "listed_price_inr": [
+          "excitel-hyd"
+        ],
+        "price_period": [
+          "excitel-hyd"
+        ],
+        "gst_included": [
+          "excitel-hyd"
+        ],
+        "access_technology": [
+          "excitel-hyd"
+        ]
+      },
+      "contradictions": []
     }
   ],
-  "notes": "Sixteen distinct Hyderabad pack/speed offers from main tariff tables. Period, GST, exact address eligibility, upload and download independently specified, and network configuration remain unknown. Two explicit price conflicts are retained. The same page also has a 75 Mbps recommendation; not counted as a confirmed offer.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null."
+  "notes": "Sixteen distinct Hyderabad pack/speed offers from main tariff tables. Period, GST, exact address eligibility, upload and download independently specified, and network configuration remain unknown. Two explicit price conflicts are retained. The same page also has a 75 Mbps recommendation; not counted as a confirmed offer.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Excitel explicitly states same prices in all cities: four offers recorded once, not duplicated across cities. Its cards say both unavailable and available for 12 months; term eligibility unresolved. Tata Bengaluru prices are starting prices, period not normalized because prose is ambiguous. Chennai corroborates Mumbai tariffs without duplicate records."
 }

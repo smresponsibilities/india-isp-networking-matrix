@@ -124,5 +124,29 @@
     "status": "under-review",
     "reason": "Official JioFiber existing-user postpaid page retrieved; dynamic tariff table absent in extracted text. Retry rather than infer values from snippets.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tataplayfiber.com/broadband-plans/bengaluru",
+    "status": "under-review",
+    "reason": "Provider plan descriptions, starting prices and claimed upload/download symmetry; price period ambiguous. No installation or network measurement performed.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.excitel.com/broadband-plans/hyderabad/",
+    "status": "under-review",
+    "reason": "Nationally uniform comparison tariff and Hyderabad page; displayed availability wording contradictory. No installation or network measurement performed.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.airtel.in/plans/broadband/chennai/",
+    "status": "under-review",
+    "reason": "City-level tariff cards corroborate existing Mumbai prices; avoid duplicate offers. No installation or network measurement performed.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.excitel.com/broadband-plans/",
+    "status": "under-review",
+    "reason": "National comparison tariff and commitment discounts. No installation or network measurement performed.",
+    "checked_on": "2026-12-16"
   }
 ]
