@@ -160,5 +160,29 @@
     "status": "under-review",
     "reason": "Nextra Fiberbolt official new-activation tariffs: 30-day 300 Mbps INR 799 + GST = 942.82, 400 Mbps INR 1099 + GST = 1296.82, 500 Mbps INR 1499 + GST = 1768.82. Quarterly and half-yearly terms also offered; advertised unlimited high-speed data. Address eligibility, installation fees, post-promotion rates, FUP details, upload speed, IPv6, CGNAT, public IP and latency unknown; no network test.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.cherrinet.in/plans",
+    "status": "under-review",
+    "reason": "Cherrinet Tamil Nadu/Chennai official tariff: 50/100/200/500/1000 Mbps INR 479/679/999/1199/1999 per month plus 18% GST. Advertised unlimited data, free installation/router subject to terms; UPI, cards, net banking, NACH and service-center cash listed. PIN-based coverage https://www.cherrinet.in/coverage. FUP, ownership, CGNAT, IPv6, upload and latency unverified.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://pioneeronline.com/broadband",
+    "status": "under-review",
+    "reason": "Pioneer Online Hyderabad direct residential tariff 50/100/150/200/300/500 Mbps INR 499/699/799/999/1249/1299 monthly before applicable tax. IMPORTANT: same page advertises no FUP but FAQ says FUP limits apply; do not label uncapped until reconciled. Symmetric speed claim not independently tested; wider corporate coverage is not direct residential availability. CGNAT, IPv6 and static IP unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://digitalfiber.in/pricing/",
+    "status": "under-review",
+    "reason": "Digital Fiber Hyderabad WiFi-only tariffs before GST: 60 Mbps INR 2394/6 months or 4188/12 months; 100 Mbps INR 1497/3 months or 4788/12 months; 200 Mbps INR 2097/3 months or 5388/12 months; 300 Mbps INR 2397/3 months or 7188/12 months. FAQ claims no FUP throttling. Six-month 100 Mbps card lists INR 499/mo but total INR 2694 (449/mo); discrepancy unresolved, omit from comparison. Router included, installation quote required. Address coverage, IPv6, CGNAT and performance untested.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.wavefiber.co.in/tg/packages/",
+    "status": "under-review",
+    "reason": "Wave Fiber Telangana monthly plans: 50/100/150/200/300/500 Mbps at INR 410/550/635/720/931/1548 before 18% GST. 50 Mbps capped at 800 GB then 2 Mbps; 100 Mbps and above advertised uncapped. Free-to-use router and installation subject to terms; long-term bonus-month plans separate. Address eligibility, upload, IPv6, CGNAT and latency unverified.",
+    "checked_on": "2026-12-16"
   }
 ]
