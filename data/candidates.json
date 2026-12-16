@@ -22,5 +22,107 @@
     "status": "under-review",
     "reason": "Delhi NCR public JioFiber/AirFiber offer page: ₹699 plus GST per month, advertised 100 Mbps. Confirm access technology and exact plan before admission.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.excitel.com/broadband-plans/delhi-ncr/",
+    "status": "under-review",
+    "reason": "Delhi NCR official starting-price observations, excluding GST: 300 Mbps Wi-Fi only INR/month 516,569,599,729 at 12,9,6,3 months respectively; 200 Mbps Wi-Fi only 466,519,549,629; 300 Mbps Wi-Fi+OTT 724,774,824,924; 200 Mbps Wi-Fi+OTT 699,749,799,899. Four distinct offers, 16 term prices; not 16 independent circle records. Upload, CGNAT and address eligibility unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.actcorp.in/broadband/bengaluru/broadband-plans",
+    "status": "under-review",
+    "reason": "ACT Bengaluru Performance Pack: advertised 50 Mbps starting INR 575; 100 Mbps starting INR 775. Provider claims equal upload/download speeds on Bengaluru plans. Exact term, GST, availability and network configuration unknown; no measurement.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tataplayfiber.com/broadband-plans/mumbai",
+    "status": "under-review",
+    "reason": "Tata Play Fiber Mumbai Mega OTT plans: advertised 1 Gbps INR 4200/month, 500 Mbps INR 2700/month, 300 Mbps INR 1750/month, all excluding GST and subject to variation. Three distinct speed tiers; upload, FUP and IP policies unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://alliancebroadband.co.in/tariff-tabular",
+    "status": "under-review",
+    "reason": "Alliance Broadband tariff register lists Kolkata and rest-of-India sections; ALLIANCE 1099 IPTV BANGLA: 30 days, 200 Mbps, unlimited data, INR 1099. Verify exact regional row and GST before admission; no independent measurement.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://wsc.cdr.bsnl.co.in/viewAllPlans",
+    "status": "under-review",
+    "reason": "BSNL official Bharat Fiber plan portal lists OTT and broadband categories; individual current circle and prices still need extraction. Do not use historical tariffs as current.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.gtplbroadband.com/gtpl-fiber-broadband-ahmedabad",
+    "status": "under-review",
+    "reason": "GTPL Ahmedabad official fiber broadband landing page identified. Exact price, validity and network policies not established. Secondary lead https://openstream.co.in/broadband/answers/gtpl-broadband-plans-in-ahmedabad requires primary cross-check.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.railwireinternet.com/plans",
+    "status": "under-review",
+    "reason": "RailWire East and West plan portal lists Maharashtra and different recharge terms. Operator attribution, specific tariff rows and circle applicability need confirmation.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://youbroadband.in/broadband-plans.php?city=pune",
+    "status": "under-review",
+    "reason": "YOU Broadband Pune official plan page; dynamic plan rendering requires extraction. Price and speed not inferred from unrendered template; secondary lead https://www.gadgets360.com/broadband-plans/you-broadband-pune.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.actcorp.in/broadband/hyderabad/broadband-plans",
+    "status": "under-review",
+    "reason": "ACT Hyderabad four pack tables list 16 speed/price pairs: Performance 100/599,200/749,300/899,500/1199,1000/2949; Starter 100/699,200/925,300/1225,500/2075; Value 100/749,300/1299,500/2149; Power 100/899,200/1099,300/1399,500/2249 (Mbps/INR). Same page recommendation table conflicts (Performance 200/799 and Value 300/949); 75 Mbps/599 also listed separately. Prices not confirmed at checkout; GST/term unknown. Provider states symmetry; short-term installation may cost 1000, free on >=6 months. All affected observations flagged for review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tataplayfiber.com/broadband-plans/new-delhi",
+    "status": "under-review",
+    "reason": "Tata Play Fiber Delhi indexed official text: one-month plan installation INR 500 and refundable deposit INR 1500; free router offer excluded. Direct retrieval failed; price tiers unverified, retry required.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.jio.com/jcms/en-in/fiber/jioairfiber-terms-and-conditions/",
+    "status": "under-review",
+    "reason": "JioAirFiber postpaid terms indexed: internet usage debited against allocation; compatible CPE required. Full text extraction returned empty; FUP threshold and applicability unknown; do not equate unlimited advertising with no FUP.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://stats.labs.apnic.net/ipv6/AS154157?c=IN&p=1&v=1&w=10&x=1",
+    "status": "under-review",
+    "reason": "APNIC Labs India country comparison indexed row for AS55836 Jio: IPv6 capable 96.30%, preferred 93.98%, 17,431,088 samples. Rolling window parameter w=10; actual date boundaries not recovered. Aggregate ASN evidence only, not fiber plan, CGNAT or individual household evidence.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://stats.labs.apnic.net/v6perf/AS149255?c=IN&d=1&w=30&x=0",
+    "status": "under-review",
+    "reason": "APNIC India country comparison indexed AS24560 Airtel broadband row: relative IPv6 minus IPv4 RTT -3.38 ms, 1,106,114 RTT samples; IPv6 failure 1.15%, 13,422 failures, 1,169,629 IPv6 samples. Window parameter w=30; boundaries not recovered. Not plan-specific latency.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.as48814.peeringdb.com/net/8366",
+    "status": "under-review",
+    "reason": "PeeringDB identifies ACT Fibernet (Atria Convergence Technologies) AS24309. Network identity only, no inference of customer public IP, routes or latency.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.airtel.in/plans/broadband/mumbai/",
+    "status": "under-review",
+    "reason": "Mumbai tariff table lists eight distinct monthly offers: INR 499/40 Mbps, 699/40, 799/100, 899/100, 999/100, 1199/100, 1599/300, 3999/1024. GST extra; bundle variants retained, not duplicated by locality. Upload, FUP, CGNAT and eligibility unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.jio.com/selfcare/recharge/fiber/?entrysource=Fiberpage+header",
+    "status": "under-review",
+    "reason": "JioFiber recharge FAQ describes 399/30 Mbps, 699/100, 999/150, 1499/300. The comparison widget could not be extracted as full text. Do not assume circle applicability or upload symmetry from this FAQ.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.jio.com/selfcare/plans/fiber/fiber-postpaid-plans-home/",
+    "status": "under-review",
+    "reason": "Official JioFiber existing-user postpaid page retrieved; dynamic tariff table absent in extracted text. Retry rather than infer values from snippets.",
+    "checked_on": "2026-12-16"
   }
 ]
