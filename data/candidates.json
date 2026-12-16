@@ -64,5 +64,11 @@
     "status": "under-review",
     "reason": "Excitel Khammam official city-specific page retrieved 2026-12-16 (web crawl older): Wi-Fi-only up to 100 Mbps INR 449/mo for 12 months, INR 499/mo for 6 months, INR 667/mo for 3 months; 150 Mbps INR 499/550/717 respectively. Terms apply; taxes and live address availability need checkout confirmation. Unlimited advertised; measured upload, latency, CGNAT, IPv6 unknown. Distinct city from existing Delhi NCR.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://alliancebroadband.co.in/kolkatatariff.php",
+    "status": "under-review",
+    "reason": "Alliance Broadband Kolkata official tariff page: Launcher 40 Mbps, 30 days, unlimited advertised, INR 425 + GST; STREAM 80 Mbps, 30 days, unlimited advertised, INR 550 + GST; both advertise 32 OTT apps. Verify current address availability and plan terms, actual upload, CGNAT, IPv6 and latency; no network test.",
+    "checked_on": "2026-12-16"
   }
 ]
