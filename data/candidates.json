@@ -112,5 +112,11 @@
     "status": "under-review",
     "reason": "Official Netplus Ludhiana city page reviewed 2026-12-16; one-month plans advertise 250 Mbps INR 699, 300 Mbps INR 799, 500 Mbps INR 999, 600 Mbps INR 1499, 1 Gbps INR 2499, equal maximum download/upload and unlimited data. Address availability, taxes, FUP details, CGNAT, IPv6 and measured performance unverified.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://wishnet.in/tariff",
+    "status": "under-review",
+    "reason": "Official Wishnet tariff page reviewed 2026-12-16; Value 50/100/125/150 Mbps symmetrical 30-day plans INR 399/499/549/599 plus 18% GST; Biz 100 symmetrical 100 Mbps INR 1499 plus GST for 30 days with static IP included. Business plan not residential static IP evidence. Installation/activation/maintenance excluded; region capacity dependent. Verify circle, address, FUP, CGNAT, IPv6 and measured speeds. PM-WANI entries marked to be announced excluded.",
+    "checked_on": "2026-12-16"
   }
 ]
