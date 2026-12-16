@@ -46,5 +46,11 @@
     "status": "under-review",
     "reason": "Official BSNL Bharat Fiber plan discovery portal; page content not machine-readable during review, so no tariff, speed, static-IP or coverage claim recorded. Obtain dated circle-specific plan evidence before admission; no actual network measurements.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.actcorp.in/broadband/bengaluru/broadband-plans",
+    "status": "under-review",
+    "reason": "Residential ACT Bengaluru official page lists Performance Pack starting 50 Mbps INR 575 and 100 Mbps INR 775, with FUP and advertised equal download/upload. Taxes, billing duration, actual address eligibility, CGNAT, IPv6, public IP and measured symmetry/latency unverified. Distinct from existing enterprise entry.",
+    "checked_on": "2026-12-16"
   }
 ]
