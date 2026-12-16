@@ -22,5 +22,17 @@
     "status": "under-review",
     "reason": "Delhi NCR public JioFiber/AirFiber offer page: ₹699 plus GST per month, advertised 100 Mbps. Confirm access technology and exact plan before admission.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.excitel.com/broadband-plans/delhi-ncr/",
+    "status": "under-review",
+    "reason": "Excitel Delhi NCR advertised Wi-Fi-only 200 Mbps INR 466/month or 300 Mbps INR 516/month plus GST on 12-month prepaid plans; no FUP advertised. Address availability, actual upload, CGNAT, IPv6, static IP and latency unknown; no measurement.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.actcorp.in/enterprise-business/eb-plans",
+    "status": "under-review",
+    "reason": "ACT enterprise business plan CBB5999 Basic 1Gbps 1M advertises INR 5999/month plus GST, 10 TB FUP and one static IP. Enterprise-only; not evidence of residential static IP. Circle availability, routing, IPv6 and real performance unverified.",
+    "checked_on": "2026-12-16"
   }
 ]
