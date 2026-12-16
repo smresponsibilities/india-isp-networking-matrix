@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "url": "https://www.airtel.in/plans/broadband/delhi/",
+    "status": "under-review",
+    "reason": "Airtel Delhi published home broadband: 100 Mbps, ₹799/month plus GST. Address eligibility, speed symmetry, CGNAT, IPv6 and measured latency unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.jio.com/selfcare/compare-plans/fiber/prepaid/",
+    "status": "under-review",
+    "reason": "JioFiber prepaid plan comparison: ₹699 plus GST, 100 Mbps upload and download. Verify period and circle applicability; no measurement performed.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.jio.com/fiber/en-in/broadband-plans/chandigarh/",
+    "status": "under-review",
+    "reason": "Chandigarh public JioFiber/AirFiber offer page: ₹699 plus GST per month, advertised 100 Mbps. Confirm access technology and exact plan before admission.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.jio.com/fiber/en-in/broadband-plans/delhi-ncr/",
+    "status": "under-review",
+    "reason": "Delhi NCR public JioFiber/AirFiber offer page: ₹699 plus GST per month, advertised 100 Mbps. Confirm access technology and exact plan before admission.",
+    "checked_on": "2026-12-16"
+  }
+]
