@@ -34,5 +34,11 @@
     "status": "under-review",
     "reason": "ACT enterprise business plan CBB5999 Basic 1Gbps 1M advertises INR 5999/month plus GST, 10 TB FUP and one static IP. Enterprise-only; not evidence of residential static IP. Circle availability, routing, IPv6 and real performance unverified.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tataplayfiber.com/broadband-plans/gurgaon",
+    "status": "under-review",
+    "reason": "Tata Play Fiber Gurgaon official plan page observed 2026-12-16: Lite 100 Mbps plus choice of 4 OTTs advertised INR 850 + GST for one month, INR 800 + GST per month for 3 months, INR 750 + GST per month for 6 months; promotions subject to change. Address eligibility, CGNAT, IPv6, upload speed and latency unverified.",
+    "checked_on": "2026-12-16"
   }
 ]
