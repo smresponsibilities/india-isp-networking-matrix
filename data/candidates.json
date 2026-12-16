@@ -76,5 +76,11 @@
     "status": "under-review",
     "reason": "Official Asianet Kochi city page observed 2026-12-16: advertised up to 100 Mbps at INR 440 with cable TV, separate INR 699 offer with unlimited data and modem. Billing period, GST, FUP, bundled conditions and address eligibility not established in extracted text; do not treat as confirmed monthly tariff. Upload, CGNAT, IPv6 and measured latency unverified.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.railwireinternet.com/plans",
+    "status": "under-review",
+    "reason": "RailWire regional partner tariff table reviewed 2026-12-16; RailTel service relationship https://www.railtel.in/our-expertise/railwire-broadband.html. Maharashtra unlimited advertised 50 Mbps INR 799 and 100 Mbps INR 999 monthly + GST; Manipur 30 Mbps INR 299/1.5TB then 2 Mbps, 50 Mbps INR 375/2.5TB then 2 Mbps, 100 Mbps INR 690/3.5TB then 2 Mbps; Mizoram 100 Mbps INR 660/2.5TB then 5 Mbps; Rest of NE 100 Mbps INR 599/3TB then 5 Mbps. Confirm local partner, exact address, plan validity, CGNAT, IPv6, upload and latency; no network measurement. Split region rows on admission.",
+    "checked_on": "2026-12-16"
   }
 ]
