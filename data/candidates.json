@@ -40,5 +40,11 @@
     "status": "under-review",
     "reason": "Tata Play Fiber Gurgaon official plan page observed 2026-12-16: Lite 100 Mbps plus choice of 4 OTTs advertised INR 850 + GST for one month, INR 800 + GST per month for 3 months, INR 750 + GST per month for 6 months; promotions subject to change. Address eligibility, CGNAT, IPv6, upload speed and latency unverified.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://wsc.cdr.bsnl.co.in/viewAllPlans",
+    "status": "under-review",
+    "reason": "Official BSNL Bharat Fiber plan discovery portal; page content not machine-readable during review, so no tariff, speed, static-IP or coverage claim recorded. Obtain dated circle-specific plan evidence before admission; no actual network measurements.",
+    "checked_on": "2026-12-16"
   }
 ]
