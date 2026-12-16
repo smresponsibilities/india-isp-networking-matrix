@@ -58,5 +58,11 @@
     "status": "under-review",
     "reason": "YOU Broadband official Mumbai broadband/OTT page search index shows 30, 60, 100, 200 Mbps options. Direct fetch inaccessible on 2026-12-16; retain as discovery lead, not verified live tariff. Price, FUP, taxes, address availability, CGNAT, IPv6, upload and latency unverified.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.excitel.com/broadband-plans/khammam/",
+    "status": "under-review",
+    "reason": "Excitel Khammam official city-specific page retrieved 2026-12-16 (web crawl older): Wi-Fi-only up to 100 Mbps INR 449/mo for 12 months, INR 499/mo for 6 months, INR 667/mo for 3 months; 150 Mbps INR 499/550/717 respectively. Terms apply; taxes and live address availability need checkout confirmation. Unlimited advertised; measured upload, latency, CGNAT, IPv6 unknown. Distinct city from existing Delhi NCR.",
+    "checked_on": "2026-12-16"
   }
 ]
