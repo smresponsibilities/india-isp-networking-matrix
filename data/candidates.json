@@ -52,5 +52,11 @@
     "status": "under-review",
     "reason": "Residential ACT Bengaluru official page lists Performance Pack starting 50 Mbps INR 575 and 100 Mbps INR 775, with FUP and advertised equal download/upload. Taxes, billing duration, actual address eligibility, CGNAT, IPv6, public IP and measured symmetry/latency unverified. Distinct from existing enterprise entry.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://youbroadband.in/broadbandplans_ott.php?city=mumbai",
+    "status": "under-review",
+    "reason": "YOU Broadband official Mumbai broadband/OTT page search index shows 30, 60, 100, 200 Mbps options. Direct fetch inaccessible on 2026-12-16; retain as discovery lead, not verified live tariff. Price, FUP, taxes, address availability, CGNAT, IPv6, upload and latency unverified.",
+    "checked_on": "2026-12-16"
   }
 ]
