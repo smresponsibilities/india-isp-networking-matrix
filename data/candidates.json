@@ -148,5 +148,11 @@
     "status": "under-review",
     "reason": "Sikkim IT Enterprise partner site lists BSNL FTTH plans starting INR 399 and broadband/OTT starting INR 699; general plan overview accessible 2026-12-16, detailed tariff page inaccessible. Partner claims not independently verified against BSNL official tariff; period, speed, GST, FUP, address, CGNAT and IPv6 unresolved. No network measurement.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://mach1broadband.com/residential-plans",
+    "status": "under-review",
+    "reason": "Mach1 official residential tariff retrieved 2026-12-16: Mumbai/Maharashtra/Goa coverage claims; 30-day 60/100/200/300/500 Mbps and 1 Gbps advertised INR 499/599/799/899/999/1999 respectively before 18% GST. Residential FUP 5120 GB/month then 10 Mbps. Gold plans selected cities only; 180/360-day prepaid variants separate. Address eligibility, symmetric throughput, CGNAT, IPv6, static IP and measured latency unknown; no network measurement.",
+    "checked_on": "2026-12-16"
   }
 ]
