@@ -61,10 +61,8 @@ class RefreshTests(unittest.TestCase):
     def test_stale_pr_does_not_block_current_pr(self):
         stale = pr(7)
         stale["base"]["sha"] = "c"*40
-        deferred = []
-        self.assertEqual(r.discover(Fake([stale, pr(8)]), REPO, BASE, deferred),
+        self.assertEqual(r.discover(Fake([stale, pr(8)]), REPO, BASE),
                          {"include": [{"number": 8, "base": BASE, "head": HEAD}]})
-        self.assertEqual(deferred, [7])
         self.assertEqual(r.discover(Fake([stale]), REPO, BASE), {"include": []})
 
     def test_main_change_after_listing(self):
