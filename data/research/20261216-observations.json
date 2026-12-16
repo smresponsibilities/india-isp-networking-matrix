@@ -188,6 +188,13 @@
       "scope": "TRAI public tariff discovery portal; individual offers require extraction",
       "observed_on": "2026-12-16",
       "kind": "official"
+    },
+    {
+      "id": "alliance-tariff-table",
+      "url": "https://alliancebroadband.co.in/tariff-tabular",
+      "scope": "Public tariff table lists package, term, speed, data description, OTT and total price; region filter values not recovered",
+      "observed_on": "2026-12-16",
+      "kind": "official"
     }
   ],
   "records": [
@@ -5775,7 +5782,1503 @@
         ]
       },
       "contradictions": []
+    },
+    {
+      "id": "alliance-utsav-400",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "Utsav 400",
+        "advertised_mbps": 400,
+        "listed_price_inr": 15600,
+        "price_period": "450 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-annual-combo-1",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "Annual Combo 1",
+        "advertised_mbps": 200,
+        "listed_price_inr": 14000,
+        "price_period": "420 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-utsav-250",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "Utsav 250",
+        "advertised_mbps": 250,
+        "listed_price_inr": 9000,
+        "price_period": "420 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-gigablast",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "Gigablast",
+        "advertised_mbps": 1000,
+        "listed_price_inr": 7000,
+        "price_period": "30 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-utsav-175",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "Utsav 175",
+        "advertised_mbps": 175,
+        "listed_price_inr": 6900,
+        "price_period": "390 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-utsav-140-360",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "Utsav 140 (6+6 months)",
+        "advertised_mbps": 140,
+        "listed_price_inr": 5100,
+        "price_period": "360 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-suraksha-300",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "Suraksha 300",
+        "advertised_mbps": 300,
+        "listed_price_inr": 5000,
+        "price_period": "150 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-suraksha-50",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "Suraksha 50",
+        "advertised_mbps": 50,
+        "listed_price_inr": 4000,
+        "price_period": "180 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-innovator",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "Innovator",
+        "advertised_mbps": 510,
+        "listed_price_inr": 3500,
+        "price_period": "30 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-qtr-400-plus",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "QTR 400+",
+        "advertised_mbps": 400,
+        "listed_price_inr": 2700,
+        "price_period": "90 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-flash-plus",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "Flash+",
+        "advertised_mbps": 400,
+        "listed_price_inr": 2600,
+        "price_period": "30 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-utsav-140-180",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "Utsav 140 (3+3 months)",
+        "advertised_mbps": 140,
+        "listed_price_inr": 2550,
+        "price_period": "180 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-qtr-150-plus",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "QTR 150+",
+        "advertised_mbps": 150,
+        "listed_price_inr": 2370,
+        "price_period": "90 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-qtr-400",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "QTR 400",
+        "advertised_mbps": 400,
+        "listed_price_inr": 2110,
+        "price_period": "90 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-welcome-150",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "Welcome 150",
+        "advertised_mbps": 150,
+        "listed_price_inr": 2100,
+        "price_period": "90 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-qtr-150",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "QTR 150",
+        "advertised_mbps": 150,
+        "listed_price_inr": 1850,
+        "price_period": "90 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-welcome-80-iptv",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "Welcome 80+ IPTV",
+        "advertised_mbps": 100,
+        "listed_price_inr": 1799,
+        "price_period": "90 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-qtr-50-plus",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "QTR 50+",
+        "advertised_mbps": 50,
+        "listed_price_inr": 1770,
+        "price_period": "90 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-speed-plus",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "Speed+",
+        "advertised_mbps": 250,
+        "listed_price_inr": 1500,
+        "price_period": "30 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-freedom-100",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "Freedom 100",
+        "advertised_mbps": 100,
+        "listed_price_inr": 1399,
+        "price_period": "90 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-qtr-50",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "QTR 50",
+        "advertised_mbps": 50,
+        "listed_price_inr": 1099,
+        "price_period": "90 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-iptv-1099",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "Alliance 1099 IPTV (language variants grouped)",
+        "advertised_mbps": 200,
+        "listed_price_inr": 1099,
+        "price_period": "30 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-iptv-hd",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "IPTV HD (language variants grouped)",
+        "advertised_mbps": 150,
+        "listed_price_inr": 900,
+        "price_period": "30 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-binge-150",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "Binge 150",
+        "advertised_mbps": 150,
+        "listed_price_inr": 850,
+        "price_period": "30 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-binge-100",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "Binge 100",
+        "advertised_mbps": 100,
+        "listed_price_inr": 700,
+        "price_period": "30 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-iptv-699",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "Alliance 699 IPTV (language variants grouped)",
+        "advertised_mbps": 80,
+        "listed_price_inr": 699,
+        "price_period": "30 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-prime-plus",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "Prime+",
+        "advertised_mbps": 150,
+        "listed_price_inr": 650,
+        "price_period": "30 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-zoom",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "Zoom",
+        "advertised_mbps": 100,
+        "listed_price_inr": 600,
+        "price_period": "30 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-binge-40",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "Binge 40",
+        "advertised_mbps": 40,
+        "listed_price_inr": 600,
+        "price_period": "30 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-iptv-basic-50",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "IPTV Basic 50",
+        "advertised_mbps": 50,
+        "listed_price_inr": 600,
+        "price_period": "30 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-stream",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "Stream",
+        "advertised_mbps": 80,
+        "listed_price_inr": 550,
+        "price_period": "30 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-starter",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "Starter",
+        "advertised_mbps": 80,
+        "listed_price_inr": 500,
+        "price_period": "30 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-launcher",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "Launcher",
+        "advertised_mbps": 40,
+        "listed_price_inr": 425,
+        "price_period": "30 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "alliance-browser",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Alliance Broadband",
+        "state": null,
+        "city": null,
+        "pack": "Browser",
+        "advertised_mbps": 50,
+        "listed_price_inr": 400,
+        "price_period": "30 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "alliance-tariff-table"
+        ],
+        "pack": [
+          "alliance-tariff-table"
+        ],
+        "advertised_mbps": [
+          "alliance-tariff-table"
+        ],
+        "listed_price_inr": [
+          "alliance-tariff-table"
+        ],
+        "price_period": [
+          "alliance-tariff-table"
+        ]
+      },
+      "contradictions": []
     }
   ],
-  "notes": "Sixteen distinct Hyderabad pack/speed offers from main tariff tables. Period, GST, exact address eligibility, upload and download independently specified, and network configuration remain unknown. Two explicit price conflicts are retained. The same page also has a 75 Mbps recommendation; not counted as a confirmed offer.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Excitel explicitly states same prices in all cities: four offers recorded once, not duplicated across cities. Its cards say both unavailable and available for 12 months; term eligibility unresolved. Tata Bengaluru prices are starting prices, period not normalized because prose is ambiguous. Chennai corroborates Mumbai tariffs without duplicate records.\nFourth expansion: SITI base fees are whole-term costs, not monthly equivalents. Published 100 Mbps 356-day offer shows base 4500 + GST 800 but total 5310; 50 Mbps 90-day offer shows base 1467 + GST 266 but total 1731. Preserve discrepancies, do not infer corrected payable total. Netplus availability varies by address; no duplicate city rows. Kerala Vision primary page unreadable; secondary source is a lead only.\nFifth expansion: Hathway's policy table is evidence of named FUP observations, not current retail eligibility. Hyderabad tariff URL contains Delhi content; no prices admitted from it. Generic policy text says 256 Kbps after threshold while named rows list other speeds; plan-specific listed values retained with discrepancy flagged in notes. Typical upload/download percentages are provider claims, not measurements.\nSixth expansion: Joint JioFiber/AirFiber offer pages repeat identical rates by city; two bundle observations only, technology unspecified. Connect tariff images not yet extracted. Airtel FUP 1 TB normalized to 1000 GB, original unit retained in source scope; no measurements.\nSeventh expansion: Sikka unlimited and capped offers have distinct price/speed/FUP combinations; GST exclusion documented for unlimited cards only. No independently measured speeds. I-ON prices absent in extracted text; BharatNet source inaccessible, both held as leads."
+  "notes": "Sixteen distinct Hyderabad pack/speed offers from main tariff tables. Period, GST, exact address eligibility, upload and download independently specified, and network configuration remain unknown. Two explicit price conflicts are retained. The same page also has a 75 Mbps recommendation; not counted as a confirmed offer.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Excitel explicitly states same prices in all cities: four offers recorded once, not duplicated across cities. Its cards say both unavailable and available for 12 months; term eligibility unresolved. Tata Bengaluru prices are starting prices, period not normalized because prose is ambiguous. Chennai corroborates Mumbai tariffs without duplicate records.\nFourth expansion: SITI base fees are whole-term costs, not monthly equivalents. Published 100 Mbps 356-day offer shows base 4500 + GST 800 but total 5310; 50 Mbps 90-day offer shows base 1467 + GST 266 but total 1731. Preserve discrepancies, do not infer corrected payable total. Netplus availability varies by address; no duplicate city rows. Kerala Vision primary page unreadable; secondary source is a lead only.\nFifth expansion: Hathway's policy table is evidence of named FUP observations, not current retail eligibility. Hyderabad tariff URL contains Delhi content; no prices admitted from it. Generic policy text says 256 Kbps after threshold while named rows list other speeds; plan-specific listed values retained with discrepancy flagged in notes. Typical upload/download percentages are provider claims, not measurements.\nSixth expansion: Joint JioFiber/AirFiber offer pages repeat identical rates by city; two bundle observations only, technology unspecified. Connect tariff images not yet extracted. Airtel FUP 1 TB normalized to 1000 GB, original unit retained in source scope; no measurements.\nSeventh expansion: Sikka unlimited and capped offers have distinct price/speed/FUP combinations; GST exclusion documented for unlimited cards only. No independently measured speeds. I-ON prices absent in extracted text; BharatNet source inaccessible, both held as leads.\nEighth expansion: Alliance tariff table region and GST inclusion not recovered, so kept null. Language-only variants grouped; SME rows omitted; validity and total price retained without misleading monthly normalization. No public IP or FUP inference from unlimited wording."
 }
