@@ -16,6 +16,7 @@ from check_links import public_endpoint, PinnedHTTPS
 from validate import ROOT, load, validate
 from review_freshness import review
 from maintenance_adapters import adapter, parse_metadata
+from maintenance_provider_evidence import parse_provider
 from maintenance_candidates import inspect_candidates
 
 REPO = re.compile(r"[A-Za-z0-9][A-Za-z0-9-]*/[A-Za-z0-9_.-]+")
@@ -141,7 +142,8 @@ class Monitor:
                 return {"state": "unavailable", "http": status}, None
         if adapter_kind:
             try:
-                value = parse_metadata(adapter_kind, json.loads(body))
+                value = (parse_provider(adapter_kind, url, body) if adapter_kind in ("provider-billing", "provider-isp")
+                         else parse_metadata(adapter_kind, json.loads(body)))
                 digest = hashlib.sha256(json.dumps(value, sort_keys=True).encode()).hexdigest()
                 state = "baseline" if not old.get("digest") else (
                     "unchanged" if old["digest"] == digest else "changed-review")
@@ -265,6 +267,18 @@ def main():
         ):
             result, data = monitor.get(url, adapter_kind=kind)
             report["live_probes"][kind] = dict(result, metadata=data)
+        report["optional_provider_probes"] = {}
+        urls = {
+            "billing": ("https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/edit-aispl-payment-method.html",
+                        "https://docs.digitalocean.com/platform/billing/taxes/ind/"),
+            "isp": ("https://www.airtel.in/plans/broadband/delhi/",
+                    "https://www.jio.com/selfcare/compare-plans/fiber/prepaid/"),
+        }.get(config["kind"], ())
+        for url in urls:
+            kind, endpoint = adapter(url)
+            result, data = monitor.get(endpoint, adapter_kind=kind)
+            report["optional_provider_probes"][url] = dict(result, metadata=data)
+            print("Provider probe", url, result["state"], result.get("http"))
         for kind, result in report["live_probes"].items():
             print("Live probe", kind, result["state"], result.get("http"))
     report["catalog_sha256"] = hashlib.sha256((ROOT / "data/entries.json").read_bytes()).hexdigest()
