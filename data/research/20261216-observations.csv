@@ -85,3 +85,6 @@
 "hathway-chennai-200","2026-12-16","under-review","Hathway","","Chennai","CC 200Mbps CHE GPON Qtrly","200","","quarterly","","","","GPON","3501","","","","","","5","Provider states typical download 80% and upload 30% of tariff; not a measurement"
 "hathway-chennai-300","2026-12-16","under-review","Hathway","","Chennai","CC 300Mbps CHE GPON Qtrly","300","","quarterly","","","","GPON","3501","","","","","","5","Provider states typical download 80% and upload 30% of tariff; not a measurement"
 "hathway-vellore-100","2026-12-16","under-review","Hathway","","Vellore","GPON_Vellore_Qtrly_100 MPBS","100","","quarterly","","","","GPON","3501","","","","","","5","Provider states typical download 80% and upload 30% of tariff; not a measurement"
+"airtel-airfiber-799","2026-12-16","under-review","Airtel","","","Xstream AirFiber advance rental","100","799","month; 6 or 12 months advance, then monthly","","","","5G fixed wireless","1000","","","","","","2",""
+"jio-joint-bundle-599","2026-12-16","under-review","Jio","","","Fiber/AirFiber entertainment bundle (technology unspecified)","30","599","month","false","","","","","","","","","","",""
+"jio-joint-bundle-899","2026-12-16","under-review","Jio","","","Fiber/AirFiber entertainment bundle (technology unspecified)","100","899","month","false","","","","","","","","","","",""

@@ -125,6 +125,41 @@
       "scope": "Hyderabad URL with Delhi tariff prose; city-specific prices unresolved",
       "observed_on": "2026-12-16",
       "kind": "official"
+    },
+    {
+      "id": "airtel-airfiber-terms",
+      "url": "https://www.airtel.in/mobile/terms-conditions",
+      "scope": "Xstream AirFiber terms: advance fee, 100 Mbps cap, 1 TB monthly FUP and 2 Mbps thereafter",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "airtel-airfiber-national",
+      "url": "https://www.airtel.in/plans/airfiber",
+      "scope": "5G fixed wireless product and coverage dependency",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "jio-chandigarh-joint",
+      "url": "https://www.jio.com/fiber/en-in/broadband-plans/chandigarh/",
+      "scope": "Joint Fiber/AirFiber offer advertising; exact access technology unspecified",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "jio-imphal-joint",
+      "url": "https://www.jio.com/fiber/en-in/broadband-plans/imphal/",
+      "scope": "Corroborates repeated joint Fiber/AirFiber offers, not distinct plans",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "connect-ftth",
+      "url": "https://www.connectbroadband.in/ftth-plans/",
+      "scope": "Punjab FTTH plan page; tariff images require separate extraction",
+      "observed_on": "2026-12-16",
+      "kind": "official"
     }
   ],
   "records": [
@@ -4537,7 +4572,166 @@
         ]
       },
       "contradictions": []
+    },
+    {
+      "id": "airtel-airfiber-799",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Airtel",
+        "state": null,
+        "city": null,
+        "pack": "Xstream AirFiber advance rental",
+        "advertised_mbps": 100,
+        "listed_price_inr": 799,
+        "price_period": "month; 6 or 12 months advance, then monthly",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "5G fixed wireless",
+        "fup_gb": 1000,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 2,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "airtel-airfiber-terms"
+        ],
+        "pack": [
+          "airtel-airfiber-terms"
+        ],
+        "advertised_mbps": [
+          "airtel-airfiber-terms"
+        ],
+        "listed_price_inr": [
+          "airtel-airfiber-terms"
+        ],
+        "price_period": [
+          "airtel-airfiber-terms"
+        ],
+        "access_technology": [
+          "airtel-airfiber-national"
+        ],
+        "fup_gb": [
+          "airtel-airfiber-terms"
+        ],
+        "post_fup_mbps": [
+          "airtel-airfiber-terms"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "jio-joint-bundle-599",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Jio",
+        "state": null,
+        "city": null,
+        "pack": "Fiber/AirFiber entertainment bundle (technology unspecified)",
+        "advertised_mbps": 30,
+        "listed_price_inr": 599,
+        "price_period": "month",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "jio-chandigarh-joint",
+          "jio-imphal-joint"
+        ],
+        "pack": [
+          "jio-chandigarh-joint",
+          "jio-imphal-joint"
+        ],
+        "advertised_mbps": [
+          "jio-chandigarh-joint",
+          "jio-imphal-joint"
+        ],
+        "listed_price_inr": [
+          "jio-chandigarh-joint",
+          "jio-imphal-joint"
+        ],
+        "price_period": [
+          "jio-chandigarh-joint",
+          "jio-imphal-joint"
+        ],
+        "gst_included": [
+          "jio-chandigarh-joint",
+          "jio-imphal-joint"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "jio-joint-bundle-899",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Jio",
+        "state": null,
+        "city": null,
+        "pack": "Fiber/AirFiber entertainment bundle (technology unspecified)",
+        "advertised_mbps": 100,
+        "listed_price_inr": 899,
+        "price_period": "month",
+        "gst_included": false,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": null,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
+      },
+      "evidence": {
+        "isp": [
+          "jio-chandigarh-joint",
+          "jio-imphal-joint"
+        ],
+        "pack": [
+          "jio-chandigarh-joint",
+          "jio-imphal-joint"
+        ],
+        "advertised_mbps": [
+          "jio-chandigarh-joint",
+          "jio-imphal-joint"
+        ],
+        "listed_price_inr": [
+          "jio-chandigarh-joint",
+          "jio-imphal-joint"
+        ],
+        "price_period": [
+          "jio-chandigarh-joint",
+          "jio-imphal-joint"
+        ],
+        "gst_included": [
+          "jio-chandigarh-joint",
+          "jio-imphal-joint"
+        ]
+      },
+      "contradictions": []
     }
   ],
-  "notes": "Sixteen distinct Hyderabad pack/speed offers from main tariff tables. Period, GST, exact address eligibility, upload and download independently specified, and network configuration remain unknown. Two explicit price conflicts are retained. The same page also has a 75 Mbps recommendation; not counted as a confirmed offer.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Excitel explicitly states same prices in all cities: four offers recorded once, not duplicated across cities. Its cards say both unavailable and available for 12 months; term eligibility unresolved. Tata Bengaluru prices are starting prices, period not normalized because prose is ambiguous. Chennai corroborates Mumbai tariffs without duplicate records.\nFourth expansion: SITI base fees are whole-term costs, not monthly equivalents. Published 100 Mbps 356-day offer shows base 4500 + GST 800 but total 5310; 50 Mbps 90-day offer shows base 1467 + GST 266 but total 1731. Preserve discrepancies, do not infer corrected payable total. Netplus availability varies by address; no duplicate city rows. Kerala Vision primary page unreadable; secondary source is a lead only.\nFifth expansion: Hathway's policy table is evidence of named FUP observations, not current retail eligibility. Hyderabad tariff URL contains Delhi content; no prices admitted from it. Generic policy text says 256 Kbps after threshold while named rows list other speeds; plan-specific listed values retained with discrepancy flagged in notes. Typical upload/download percentages are provider claims, not measurements."
+  "notes": "Sixteen distinct Hyderabad pack/speed offers from main tariff tables. Period, GST, exact address eligibility, upload and download independently specified, and network configuration remain unknown. Two explicit price conflicts are retained. The same page also has a 75 Mbps recommendation; not counted as a confirmed offer.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Excitel explicitly states same prices in all cities: four offers recorded once, not duplicated across cities. Its cards say both unavailable and available for 12 months; term eligibility unresolved. Tata Bengaluru prices are starting prices, period not normalized because prose is ambiguous. Chennai corroborates Mumbai tariffs without duplicate records.\nFourth expansion: SITI base fees are whole-term costs, not monthly equivalents. Published 100 Mbps 356-day offer shows base 4500 + GST 800 but total 5310; 50 Mbps 90-day offer shows base 1467 + GST 266 but total 1731. Preserve discrepancies, do not infer corrected payable total. Netplus availability varies by address; no duplicate city rows. Kerala Vision primary page unreadable; secondary source is a lead only.\nFifth expansion: Hathway's policy table is evidence of named FUP observations, not current retail eligibility. Hyderabad tariff URL contains Delhi content; no prices admitted from it. Generic policy text says 256 Kbps after threshold while named rows list other speeds; plan-specific listed values retained with discrepancy flagged in notes. Typical upload/download percentages are provider claims, not measurements.\nSixth expansion: Joint JioFiber/AirFiber offer pages repeat identical rates by city; two bundle observations only, technology unspecified. Connect tariff images not yet extracted. Airtel FUP 1 TB normalized to 1000 GB, original unit retained in source scope; no measurements."
 }

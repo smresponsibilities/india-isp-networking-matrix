@@ -190,5 +190,29 @@
     "status": "under-review",
     "reason": "Hyderabad URL with Delhi tariff prose; city-specific prices unresolved. See structured source register.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.airtel.in/mobile/terms-conditions",
+    "status": "under-review",
+    "reason": "Xstream AirFiber terms: advance fee, 100 Mbps cap, 1 TB monthly FUP and 2 Mbps thereafter. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.airtel.in/plans/airfiber",
+    "status": "under-review",
+    "reason": "5G fixed wireless product and coverage dependency. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.jio.com/fiber/en-in/broadband-plans/imphal/",
+    "status": "under-review",
+    "reason": "Corroborates repeated joint Fiber/AirFiber offers, not distinct plans. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.connectbroadband.in/ftth-plans/",
+    "status": "under-review",
+    "reason": "Punjab FTTH plan page; tariff images require separate extraction. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
   }
 ]
