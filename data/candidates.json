@@ -94,5 +94,11 @@
     "status": "under-review",
     "reason": "Kerala Vision Broadband official search-index snapshot advertises INR 399 for 30 days and up to 40 Mbps, crawl within 3 days of 2026-12-16. Direct official page returned no readable text; tariff mapping requires independent confirmation. GST, FUP, address eligibility, upload, CGNAT, IPv6 and latency unknown; no network test.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://mysiti.in/plans-pricing",
+    "status": "under-review",
+    "reason": "Official SITI broadband tariff page retrieved 2026-12-16 lists 30-day 50/100/200/300 Mbps at INR 499/699/899/999 before GST, respectively; zero activation fee advertised. Yearly 100 Mbps row states 356 days and inconsistent GST total: flag rather than normalize. Service circle/coverage must be confirmed by address; TRAI provider listing https://trai.gov.in/consumer-info/cgr/internet-service-providers?page=9. FUP, CGNAT, IPv6, upload and latency unverified.",
+    "checked_on": "2026-12-16"
   }
 ]
