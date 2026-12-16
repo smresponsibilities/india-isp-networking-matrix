@@ -70,5 +70,11 @@
     "status": "under-review",
     "reason": "Alliance Broadband Kolkata official tariff page: Launcher 40 Mbps, 30 days, unlimited advertised, INR 425 + GST; STREAM 80 Mbps, 30 days, unlimited advertised, INR 550 + GST; both advertise 32 OTT apps. Verify current address availability and plan terms, actual upload, CGNAT, IPv6 and latency; no network test.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://asianetbroadband.in/locations/broadband-in-kochi/",
+    "status": "under-review",
+    "reason": "Official Asianet Kochi city page observed 2026-12-16: advertised up to 100 Mbps at INR 440 with cable TV, separate INR 699 offer with unlimited data and modem. Billing period, GST, FUP, bundled conditions and address eligibility not established in extracted text; do not treat as confirmed monthly tariff. Upload, CGNAT, IPv6 and measured latency unverified.",
+    "checked_on": "2026-12-16"
   }
 ]
