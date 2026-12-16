@@ -178,5 +178,17 @@
     "status": "under-review",
     "reason": "Secondary tariff extraction; awaiting primary confirmation. See structured source register; unresolved fields remain unknown.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.hathway.com/Broadband/FairUsagePolicy",
+    "status": "under-review",
+    "reason": "Named plan FUP table, post-threshold speeds, typical download/upload ratio; current sale eligibility unknown. See structured source register.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.hathway.com/Broadband/HomeBroadband/Hyderabad",
+    "status": "under-review",
+    "reason": "Hyderabad URL with Delhi tariff prose; city-specific prices unresolved. See structured source register.",
+    "checked_on": "2026-12-16"
   }
 ]

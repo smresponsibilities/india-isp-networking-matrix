@@ -16,7 +16,9 @@
     "public_ipv4",
     "ipv6",
     "static_ip",
-    "bridge_mode"
+    "bridge_mode",
+    "post_fup_mbps",
+    "typical_speed_claim"
   ],
   "sources": [
     {
@@ -109,6 +111,20 @@
       "scope": "Secondary tariff extraction; awaiting primary confirmation",
       "observed_on": "2026-12-16",
       "kind": "community"
+    },
+    {
+      "id": "hathway-fup",
+      "url": "https://www.hathway.com/Broadband/FairUsagePolicy",
+      "scope": "Named plan FUP table, post-threshold speeds, typical download/upload ratio; current sale eligibility unknown",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "hathway-hyd-conflict",
+      "url": "https://www.hathway.com/Broadband/HomeBroadband/Hyderabad",
+      "scope": "Hyderabad URL with Delhi tariff prose; city-specific prices unresolved",
+      "observed_on": "2026-12-16",
+      "kind": "official"
     }
   ],
   "records": [
@@ -133,7 +149,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -178,7 +196,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -230,7 +250,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -275,7 +297,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -320,7 +344,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -365,7 +391,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -410,7 +438,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -455,7 +485,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -500,7 +532,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -545,7 +579,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -590,7 +626,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -642,7 +680,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -687,7 +727,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -732,7 +774,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -777,7 +821,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -822,7 +868,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -867,7 +915,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -921,7 +971,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -975,7 +1027,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -1029,7 +1083,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -1083,7 +1139,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -1137,7 +1195,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -1191,7 +1251,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -1245,7 +1307,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -1299,7 +1363,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -1341,7 +1407,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -1386,7 +1454,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -1428,7 +1498,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -1473,7 +1545,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -1524,7 +1598,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -1575,7 +1651,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -1626,7 +1704,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -1677,7 +1757,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -1728,7 +1810,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -1779,7 +1863,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -1830,7 +1916,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -1878,7 +1966,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -1926,7 +2016,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -1974,7 +2066,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -2022,7 +2116,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -2070,7 +2166,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -2118,7 +2216,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -2166,7 +2266,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -2214,7 +2316,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -2262,7 +2366,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -2310,7 +2416,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -2358,7 +2466,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -2406,7 +2516,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -2454,7 +2566,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -2499,7 +2613,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -2544,7 +2660,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -2589,7 +2707,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -2634,7 +2754,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -2679,7 +2801,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -2724,7 +2848,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -2769,7 +2895,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -2821,7 +2949,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -2866,7 +2996,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -2911,7 +3043,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -2956,7 +3090,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -3001,7 +3137,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -3046,7 +3184,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -3091,7 +3231,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -3136,7 +3278,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -3181,7 +3325,9 @@
         "public_ipv4": null,
         "ipv6": null,
         "static_ip": null,
-        "bridge_mode": null
+        "bridge_mode": null,
+        "post_fup_mbps": null,
+        "typical_speed_claim": null
       },
       "evidence": {
         "isp": [
@@ -3204,7 +3350,1194 @@
         ]
       },
       "contradictions": []
+    },
+    {
+      "id": "hathway-delhi-east-50",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Hathway",
+        "state": null,
+        "city": "Delhi",
+        "pack": "GPON_EAST_DELHI_50Mbps Prepd Quarterly",
+        "advertised_mbps": 50,
+        "listed_price_inr": null,
+        "price_period": "quarterly",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "GPON",
+        "fup_gb": 3501,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 5,
+        "typical_speed_claim": "Provider states typical download 80% and upload 30% of tariff; not a measurement"
+      },
+      "evidence": {
+        "isp": [
+          "hathway-fup"
+        ],
+        "city": [
+          "hathway-fup"
+        ],
+        "pack": [
+          "hathway-fup"
+        ],
+        "advertised_mbps": [
+          "hathway-fup"
+        ],
+        "fup_gb": [
+          "hathway-fup"
+        ],
+        "post_fup_mbps": [
+          "hathway-fup"
+        ],
+        "price_period": [
+          "hathway-fup"
+        ],
+        "typical_speed_claim": [
+          "hathway-fup"
+        ],
+        "access_technology": [
+          "hathway-fup"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "hathway-delhi-supervalue-100",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Hathway",
+        "state": null,
+        "city": "Delhi",
+        "pack": "Delhi GPON SuperValue 100 Mbps Qrtly",
+        "advertised_mbps": 100,
+        "listed_price_inr": null,
+        "price_period": "quarterly",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "GPON",
+        "fup_gb": 3501,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 5,
+        "typical_speed_claim": "Provider states typical download 80% and upload 30% of tariff; not a measurement"
+      },
+      "evidence": {
+        "isp": [
+          "hathway-fup"
+        ],
+        "city": [
+          "hathway-fup"
+        ],
+        "pack": [
+          "hathway-fup"
+        ],
+        "advertised_mbps": [
+          "hathway-fup"
+        ],
+        "fup_gb": [
+          "hathway-fup"
+        ],
+        "post_fup_mbps": [
+          "hathway-fup"
+        ],
+        "price_period": [
+          "hathway-fup"
+        ],
+        "typical_speed_claim": [
+          "hathway-fup"
+        ],
+        "access_technology": [
+          "hathway-fup"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "hathway-delhi-hero-50",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Hathway",
+        "state": null,
+        "city": "Delhi",
+        "pack": "Del_GPON_Unltd_Hero_Pre_50 Mbps Monthly",
+        "advertised_mbps": 50,
+        "listed_price_inr": null,
+        "price_period": "monthly",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "GPON",
+        "fup_gb": 3501,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 5,
+        "typical_speed_claim": "Provider states typical download 80% and upload 30% of tariff; not a measurement"
+      },
+      "evidence": {
+        "isp": [
+          "hathway-fup"
+        ],
+        "city": [
+          "hathway-fup"
+        ],
+        "pack": [
+          "hathway-fup"
+        ],
+        "advertised_mbps": [
+          "hathway-fup"
+        ],
+        "fup_gb": [
+          "hathway-fup"
+        ],
+        "post_fup_mbps": [
+          "hathway-fup"
+        ],
+        "price_period": [
+          "hathway-fup"
+        ],
+        "typical_speed_claim": [
+          "hathway-fup"
+        ],
+        "access_technology": [
+          "hathway-fup"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "hathway-delhi-superthunder",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Hathway",
+        "state": null,
+        "city": "Delhi",
+        "pack": "SPL NEW GPON SUPERTHUNDER 150Mbps DEL Pre Mtly",
+        "advertised_mbps": 200,
+        "listed_price_inr": null,
+        "price_period": "monthly",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "GPON",
+        "fup_gb": 3501,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 5,
+        "typical_speed_claim": "Provider states typical download 80% and upload 30% of tariff; not a measurement"
+      },
+      "evidence": {
+        "isp": [
+          "hathway-fup"
+        ],
+        "city": [
+          "hathway-fup"
+        ],
+        "pack": [
+          "hathway-fup"
+        ],
+        "advertised_mbps": [
+          "hathway-fup"
+        ],
+        "fup_gb": [
+          "hathway-fup"
+        ],
+        "post_fup_mbps": [
+          "hathway-fup"
+        ],
+        "price_period": [
+          "hathway-fup"
+        ],
+        "typical_speed_claim": [
+          "hathway-fup"
+        ],
+        "access_technology": [
+          "hathway-fup"
+        ]
+      },
+      "contradictions": [
+        {
+          "field": "advertised_mbps",
+          "value": 150,
+          "source_id": "hathway-fup",
+          "context": "Plan name embeds different speed than FUP speed column; verify before admission"
+        }
+      ]
+    },
+    {
+      "id": "hathway-delhi-superstorm",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Hathway",
+        "state": null,
+        "city": "Delhi",
+        "pack": "SPL NEW GPON SUPERSTORM 100Mbps DEL Pre Mtly",
+        "advertised_mbps": 200,
+        "listed_price_inr": null,
+        "price_period": "monthly",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "GPON",
+        "fup_gb": 3501,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 5,
+        "typical_speed_claim": "Provider states typical download 80% and upload 30% of tariff; not a measurement"
+      },
+      "evidence": {
+        "isp": [
+          "hathway-fup"
+        ],
+        "city": [
+          "hathway-fup"
+        ],
+        "pack": [
+          "hathway-fup"
+        ],
+        "advertised_mbps": [
+          "hathway-fup"
+        ],
+        "fup_gb": [
+          "hathway-fup"
+        ],
+        "post_fup_mbps": [
+          "hathway-fup"
+        ],
+        "price_period": [
+          "hathway-fup"
+        ],
+        "typical_speed_claim": [
+          "hathway-fup"
+        ],
+        "access_technology": [
+          "hathway-fup"
+        ]
+      },
+      "contradictions": [
+        {
+          "field": "advertised_mbps",
+          "value": 100,
+          "source_id": "hathway-fup",
+          "context": "Plan name embeds different speed than FUP speed column; verify before admission"
+        }
+      ]
+    },
+    {
+      "id": "hathway-bengaluru-star-200",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Hathway",
+        "state": null,
+        "city": "Bengaluru",
+        "pack": "BLR_STAR_200 MBPS DUALBAND PLAN_QRTLY",
+        "advertised_mbps": 200,
+        "listed_price_inr": null,
+        "price_period": "quarterly",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": null,
+        "fup_gb": 3001,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 6,
+        "typical_speed_claim": "Provider states typical download 80% and upload 30% of tariff; not a measurement"
+      },
+      "evidence": {
+        "isp": [
+          "hathway-fup"
+        ],
+        "city": [
+          "hathway-fup"
+        ],
+        "pack": [
+          "hathway-fup"
+        ],
+        "advertised_mbps": [
+          "hathway-fup"
+        ],
+        "fup_gb": [
+          "hathway-fup"
+        ],
+        "post_fup_mbps": [
+          "hathway-fup"
+        ],
+        "price_period": [
+          "hathway-fup"
+        ],
+        "typical_speed_claim": [
+          "hathway-fup"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "hathway-bengaluru-smart-200",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Hathway",
+        "state": null,
+        "city": "Bengaluru",
+        "pack": "GPON BANG Smart Segment-OTT-YTV 200 Mbps 90D",
+        "advertised_mbps": 200,
+        "listed_price_inr": null,
+        "price_period": "90 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "GPON",
+        "fup_gb": 3501,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 5,
+        "typical_speed_claim": "Provider states typical download 80% and upload 30% of tariff; not a measurement"
+      },
+      "evidence": {
+        "isp": [
+          "hathway-fup"
+        ],
+        "city": [
+          "hathway-fup"
+        ],
+        "pack": [
+          "hathway-fup"
+        ],
+        "advertised_mbps": [
+          "hathway-fup"
+        ],
+        "fup_gb": [
+          "hathway-fup"
+        ],
+        "post_fup_mbps": [
+          "hathway-fup"
+        ],
+        "price_period": [
+          "hathway-fup"
+        ],
+        "typical_speed_claim": [
+          "hathway-fup"
+        ],
+        "access_technology": [
+          "hathway-fup"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "hathway-hyderabad-power-200",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Hathway",
+        "state": null,
+        "city": "Hyderabad",
+        "pack": "POWER GPON HYD Pre_Qrtly",
+        "advertised_mbps": 200,
+        "listed_price_inr": null,
+        "price_period": "quarterly",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "GPON",
+        "fup_gb": 3501,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 5,
+        "typical_speed_claim": "Provider states typical download 80% and upload 30% of tariff; not a measurement"
+      },
+      "evidence": {
+        "isp": [
+          "hathway-fup"
+        ],
+        "city": [
+          "hathway-fup"
+        ],
+        "pack": [
+          "hathway-fup"
+        ],
+        "advertised_mbps": [
+          "hathway-fup"
+        ],
+        "fup_gb": [
+          "hathway-fup"
+        ],
+        "post_fup_mbps": [
+          "hathway-fup"
+        ],
+        "price_period": [
+          "hathway-fup"
+        ],
+        "typical_speed_claim": [
+          "hathway-fup"
+        ],
+        "access_technology": [
+          "hathway-fup"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "hathway-mumbai-smart-200",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Hathway",
+        "state": null,
+        "city": "Mumbai",
+        "pack": "GPON MUM Smart Bundle-OTT-YTV 200 Mbps 90D",
+        "advertised_mbps": 200,
+        "listed_price_inr": null,
+        "price_period": "90 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "GPON",
+        "fup_gb": 3501,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 5,
+        "typical_speed_claim": "Provider states typical download 80% and upload 30% of tariff; not a measurement"
+      },
+      "evidence": {
+        "isp": [
+          "hathway-fup"
+        ],
+        "city": [
+          "hathway-fup"
+        ],
+        "pack": [
+          "hathway-fup"
+        ],
+        "advertised_mbps": [
+          "hathway-fup"
+        ],
+        "fup_gb": [
+          "hathway-fup"
+        ],
+        "post_fup_mbps": [
+          "hathway-fup"
+        ],
+        "price_period": [
+          "hathway-fup"
+        ],
+        "typical_speed_claim": [
+          "hathway-fup"
+        ],
+        "access_technology": [
+          "hathway-fup"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "hathway-mumbai-smart-300",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Hathway",
+        "state": null,
+        "city": "Mumbai",
+        "pack": "GPON MUM Smart Bundle-OTT-YTV 300 Mbps 90D",
+        "advertised_mbps": 300,
+        "listed_price_inr": null,
+        "price_period": "90 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "GPON",
+        "fup_gb": 3501,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 5,
+        "typical_speed_claim": "Provider states typical download 80% and upload 30% of tariff; not a measurement"
+      },
+      "evidence": {
+        "isp": [
+          "hathway-fup"
+        ],
+        "city": [
+          "hathway-fup"
+        ],
+        "pack": [
+          "hathway-fup"
+        ],
+        "advertised_mbps": [
+          "hathway-fup"
+        ],
+        "fup_gb": [
+          "hathway-fup"
+        ],
+        "post_fup_mbps": [
+          "hathway-fup"
+        ],
+        "price_period": [
+          "hathway-fup"
+        ],
+        "typical_speed_claim": [
+          "hathway-fup"
+        ],
+        "access_technology": [
+          "hathway-fup"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "hathway-mumbai-smart-50",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Hathway",
+        "state": null,
+        "city": "Mumbai",
+        "pack": "GPON MUM Smart Bundle-OTT-YTV 50 Mbps 90D",
+        "advertised_mbps": 50,
+        "listed_price_inr": null,
+        "price_period": "90 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "GPON",
+        "fup_gb": 3501,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 5,
+        "typical_speed_claim": "Provider states typical download 80% and upload 30% of tariff; not a measurement"
+      },
+      "evidence": {
+        "isp": [
+          "hathway-fup"
+        ],
+        "city": [
+          "hathway-fup"
+        ],
+        "pack": [
+          "hathway-fup"
+        ],
+        "advertised_mbps": [
+          "hathway-fup"
+        ],
+        "fup_gb": [
+          "hathway-fup"
+        ],
+        "post_fup_mbps": [
+          "hathway-fup"
+        ],
+        "price_period": [
+          "hathway-fup"
+        ],
+        "typical_speed_claim": [
+          "hathway-fup"
+        ],
+        "access_technology": [
+          "hathway-fup"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "hathway-mumbai-smart-75",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Hathway",
+        "state": null,
+        "city": "Mumbai",
+        "pack": "GPON MUM Smart Bundle-OTT-YTV 75 Mbps 90D",
+        "advertised_mbps": 75,
+        "listed_price_inr": null,
+        "price_period": "90 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "GPON",
+        "fup_gb": 3501,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 5,
+        "typical_speed_claim": "Provider states typical download 80% and upload 30% of tariff; not a measurement"
+      },
+      "evidence": {
+        "isp": [
+          "hathway-fup"
+        ],
+        "city": [
+          "hathway-fup"
+        ],
+        "pack": [
+          "hathway-fup"
+        ],
+        "advertised_mbps": [
+          "hathway-fup"
+        ],
+        "fup_gb": [
+          "hathway-fup"
+        ],
+        "post_fup_mbps": [
+          "hathway-fup"
+        ],
+        "price_period": [
+          "hathway-fup"
+        ],
+        "typical_speed_claim": [
+          "hathway-fup"
+        ],
+        "access_technology": [
+          "hathway-fup"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "hathway-mumbai-value-150",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Hathway",
+        "state": null,
+        "city": "Mumbai",
+        "pack": "GPON_SMART value MUM_150Mbps_Pre Qtrly",
+        "advertised_mbps": 150,
+        "listed_price_inr": null,
+        "price_period": "quarterly",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "GPON",
+        "fup_gb": 1500,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 5,
+        "typical_speed_claim": "Provider states typical download 80% and upload 30% of tariff; not a measurement"
+      },
+      "evidence": {
+        "isp": [
+          "hathway-fup"
+        ],
+        "city": [
+          "hathway-fup"
+        ],
+        "pack": [
+          "hathway-fup"
+        ],
+        "advertised_mbps": [
+          "hathway-fup"
+        ],
+        "fup_gb": [
+          "hathway-fup"
+        ],
+        "post_fup_mbps": [
+          "hathway-fup"
+        ],
+        "price_period": [
+          "hathway-fup"
+        ],
+        "typical_speed_claim": [
+          "hathway-fup"
+        ],
+        "access_technology": [
+          "hathway-fup"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "hathway-pune-smart-200",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Hathway",
+        "state": null,
+        "city": "Pune",
+        "pack": "GPON PUNE Smart Bundle-OTT-YTV 200 Mbps 90D",
+        "advertised_mbps": 200,
+        "listed_price_inr": null,
+        "price_period": "90 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "GPON",
+        "fup_gb": 3501,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 5,
+        "typical_speed_claim": "Provider states typical download 80% and upload 30% of tariff; not a measurement"
+      },
+      "evidence": {
+        "isp": [
+          "hathway-fup"
+        ],
+        "city": [
+          "hathway-fup"
+        ],
+        "pack": [
+          "hathway-fup"
+        ],
+        "advertised_mbps": [
+          "hathway-fup"
+        ],
+        "fup_gb": [
+          "hathway-fup"
+        ],
+        "post_fup_mbps": [
+          "hathway-fup"
+        ],
+        "price_period": [
+          "hathway-fup"
+        ],
+        "typical_speed_claim": [
+          "hathway-fup"
+        ],
+        "access_technology": [
+          "hathway-fup"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "hathway-pune-smart-300",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Hathway",
+        "state": null,
+        "city": "Pune",
+        "pack": "GPON PUNE Smart Bundle-OTT-YTV 300 Mbps 90D",
+        "advertised_mbps": 300,
+        "listed_price_inr": null,
+        "price_period": "90 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "GPON",
+        "fup_gb": 3501,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 5,
+        "typical_speed_claim": "Provider states typical download 80% and upload 30% of tariff; not a measurement"
+      },
+      "evidence": {
+        "isp": [
+          "hathway-fup"
+        ],
+        "city": [
+          "hathway-fup"
+        ],
+        "pack": [
+          "hathway-fup"
+        ],
+        "advertised_mbps": [
+          "hathway-fup"
+        ],
+        "fup_gb": [
+          "hathway-fup"
+        ],
+        "post_fup_mbps": [
+          "hathway-fup"
+        ],
+        "price_period": [
+          "hathway-fup"
+        ],
+        "typical_speed_claim": [
+          "hathway-fup"
+        ],
+        "access_technology": [
+          "hathway-fup"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "hathway-pune-smart-75",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Hathway",
+        "state": null,
+        "city": "Pune",
+        "pack": "GPON PUNE Smart Bundle-OTT-YTV 75 Mbps 90D",
+        "advertised_mbps": 75,
+        "listed_price_inr": null,
+        "price_period": "90 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "GPON",
+        "fup_gb": 3501,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 4,
+        "typical_speed_claim": "Provider states typical download 80% and upload 30% of tariff; not a measurement"
+      },
+      "evidence": {
+        "isp": [
+          "hathway-fup"
+        ],
+        "city": [
+          "hathway-fup"
+        ],
+        "pack": [
+          "hathway-fup"
+        ],
+        "advertised_mbps": [
+          "hathway-fup"
+        ],
+        "fup_gb": [
+          "hathway-fup"
+        ],
+        "post_fup_mbps": [
+          "hathway-fup"
+        ],
+        "price_period": [
+          "hathway-fup"
+        ],
+        "typical_speed_claim": [
+          "hathway-fup"
+        ],
+        "access_technology": [
+          "hathway-fup"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "hathway-pune-docsis-100",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Hathway",
+        "state": null,
+        "city": "Pune",
+        "pack": "DOCSIS PUNE Smart Bundle-OTT-YTV 100 Mbps 90D",
+        "advertised_mbps": 100,
+        "listed_price_inr": null,
+        "price_period": "90 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "DOCSIS",
+        "fup_gb": 3501,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 5,
+        "typical_speed_claim": "Provider states typical download 80% and upload 30% of tariff; not a measurement"
+      },
+      "evidence": {
+        "isp": [
+          "hathway-fup"
+        ],
+        "city": [
+          "hathway-fup"
+        ],
+        "pack": [
+          "hathway-fup"
+        ],
+        "advertised_mbps": [
+          "hathway-fup"
+        ],
+        "fup_gb": [
+          "hathway-fup"
+        ],
+        "post_fup_mbps": [
+          "hathway-fup"
+        ],
+        "price_period": [
+          "hathway-fup"
+        ],
+        "typical_speed_claim": [
+          "hathway-fup"
+        ],
+        "access_technology": [
+          "hathway-fup"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "hathway-surat-smart-200",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Hathway",
+        "state": null,
+        "city": "Surat",
+        "pack": "GPON SUR Smart Bundle-OTT-YTV 200 Mbps 90D",
+        "advertised_mbps": 200,
+        "listed_price_inr": null,
+        "price_period": "90 days",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "GPON",
+        "fup_gb": 3501,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 5,
+        "typical_speed_claim": "Provider states typical download 80% and upload 30% of tariff; not a measurement"
+      },
+      "evidence": {
+        "isp": [
+          "hathway-fup"
+        ],
+        "city": [
+          "hathway-fup"
+        ],
+        "pack": [
+          "hathway-fup"
+        ],
+        "advertised_mbps": [
+          "hathway-fup"
+        ],
+        "fup_gb": [
+          "hathway-fup"
+        ],
+        "post_fup_mbps": [
+          "hathway-fup"
+        ],
+        "price_period": [
+          "hathway-fup"
+        ],
+        "typical_speed_claim": [
+          "hathway-fup"
+        ],
+        "access_technology": [
+          "hathway-fup"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "hathway-chennai-200",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Hathway",
+        "state": null,
+        "city": "Chennai",
+        "pack": "CC 200Mbps CHE GPON Qtrly",
+        "advertised_mbps": 200,
+        "listed_price_inr": null,
+        "price_period": "quarterly",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "GPON",
+        "fup_gb": 3501,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 5,
+        "typical_speed_claim": "Provider states typical download 80% and upload 30% of tariff; not a measurement"
+      },
+      "evidence": {
+        "isp": [
+          "hathway-fup"
+        ],
+        "city": [
+          "hathway-fup"
+        ],
+        "pack": [
+          "hathway-fup"
+        ],
+        "advertised_mbps": [
+          "hathway-fup"
+        ],
+        "fup_gb": [
+          "hathway-fup"
+        ],
+        "post_fup_mbps": [
+          "hathway-fup"
+        ],
+        "price_period": [
+          "hathway-fup"
+        ],
+        "typical_speed_claim": [
+          "hathway-fup"
+        ],
+        "access_technology": [
+          "hathway-fup"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "hathway-chennai-300",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Hathway",
+        "state": null,
+        "city": "Chennai",
+        "pack": "CC 300Mbps CHE GPON Qtrly",
+        "advertised_mbps": 300,
+        "listed_price_inr": null,
+        "price_period": "quarterly",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "GPON",
+        "fup_gb": 3501,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 5,
+        "typical_speed_claim": "Provider states typical download 80% and upload 30% of tariff; not a measurement"
+      },
+      "evidence": {
+        "isp": [
+          "hathway-fup"
+        ],
+        "city": [
+          "hathway-fup"
+        ],
+        "pack": [
+          "hathway-fup"
+        ],
+        "advertised_mbps": [
+          "hathway-fup"
+        ],
+        "fup_gb": [
+          "hathway-fup"
+        ],
+        "post_fup_mbps": [
+          "hathway-fup"
+        ],
+        "price_period": [
+          "hathway-fup"
+        ],
+        "typical_speed_claim": [
+          "hathway-fup"
+        ],
+        "access_technology": [
+          "hathway-fup"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "hathway-vellore-100",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "isp": "Hathway",
+        "state": null,
+        "city": "Vellore",
+        "pack": "GPON_Vellore_Qtrly_100 MPBS",
+        "advertised_mbps": 100,
+        "listed_price_inr": null,
+        "price_period": "quarterly",
+        "gst_included": null,
+        "upload_mbps": null,
+        "download_mbps": null,
+        "access_technology": "GPON",
+        "fup_gb": 3501,
+        "cgnat": null,
+        "public_ipv4": null,
+        "ipv6": null,
+        "static_ip": null,
+        "bridge_mode": null,
+        "post_fup_mbps": 5,
+        "typical_speed_claim": "Provider states typical download 80% and upload 30% of tariff; not a measurement"
+      },
+      "evidence": {
+        "isp": [
+          "hathway-fup"
+        ],
+        "city": [
+          "hathway-fup"
+        ],
+        "pack": [
+          "hathway-fup"
+        ],
+        "advertised_mbps": [
+          "hathway-fup"
+        ],
+        "fup_gb": [
+          "hathway-fup"
+        ],
+        "post_fup_mbps": [
+          "hathway-fup"
+        ],
+        "price_period": [
+          "hathway-fup"
+        ],
+        "typical_speed_claim": [
+          "hathway-fup"
+        ],
+        "access_technology": [
+          "hathway-fup"
+        ]
+      },
+      "contradictions": []
     }
   ],
-  "notes": "Sixteen distinct Hyderabad pack/speed offers from main tariff tables. Period, GST, exact address eligibility, upload and download independently specified, and network configuration remain unknown. Two explicit price conflicts are retained. The same page also has a 75 Mbps recommendation; not counted as a confirmed offer.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Excitel explicitly states same prices in all cities: four offers recorded once, not duplicated across cities. Its cards say both unavailable and available for 12 months; term eligibility unresolved. Tata Bengaluru prices are starting prices, period not normalized because prose is ambiguous. Chennai corroborates Mumbai tariffs without duplicate records.\nFourth expansion: SITI base fees are whole-term costs, not monthly equivalents. Published 100 Mbps 356-day offer shows base 4500 + GST 800 but total 5310; 50 Mbps 90-day offer shows base 1467 + GST 266 but total 1731. Preserve discrepancies, do not infer corrected payable total. Netplus availability varies by address; no duplicate city rows. Kerala Vision primary page unreadable; secondary source is a lead only."
+  "notes": "Sixteen distinct Hyderabad pack/speed offers from main tariff tables. Period, GST, exact address eligibility, upload and download independently specified, and network configuration remain unknown. Two explicit price conflicts are retained. The same page also has a 75 Mbps recommendation; not counted as a confirmed offer.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Excitel explicitly states same prices in all cities: four offers recorded once, not duplicated across cities. Its cards say both unavailable and available for 12 months; term eligibility unresolved. Tata Bengaluru prices are starting prices, period not normalized because prose is ambiguous. Chennai corroborates Mumbai tariffs without duplicate records.\nFourth expansion: SITI base fees are whole-term costs, not monthly equivalents. Published 100 Mbps 356-day offer shows base 4500 + GST 800 but total 5310; 50 Mbps 90-day offer shows base 1467 + GST 266 but total 1731. Preserve discrepancies, do not infer corrected payable total. Netplus availability varies by address; no duplicate city rows. Kerala Vision primary page unreadable; secondary source is a lead only.\nFifth expansion: Hathway's policy table is evidence of named FUP observations, not current retail eligibility. Hyderabad tariff URL contains Delhi content; no prices admitted from it. Generic policy text says 256 Kbps after threshold while named rows list other speeds; plan-specific listed values retained with discrepancy flagged in notes. Typical upload/download percentages are provider claims, not measurements."
 }

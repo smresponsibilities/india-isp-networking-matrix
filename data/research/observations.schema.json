@@ -21,7 +21,9 @@
         "public_ipv4",
         "ipv6",
         "static_ip",
-        "bridge_mode"
+        "bridge_mode",
+        "post_fup_mbps",
+        "typical_speed_claim"
       ]
     },
     "sources": {
@@ -221,6 +223,22 @@
                   "boolean",
                   "null"
                 ]
+              },
+              "post_fup_mbps": {
+                "type": [
+                  "string",
+                  "integer",
+                  "boolean",
+                  "null"
+                ]
+              },
+              "typical_speed_claim": {
+                "type": [
+                  "string",
+                  "integer",
+                  "boolean",
+                  "null"
+                ]
               }
             },
             "required": [
@@ -240,7 +258,9 @@
               "public_ipv4",
               "ipv6",
               "static_ip",
-              "bridge_mode"
+              "bridge_mode",
+              "post_fup_mbps",
+              "typical_speed_claim"
             ]
           },
           "evidence": {
@@ -399,6 +419,24 @@
                   "type": "string",
                   "pattern": "^[a-z0-9][a-z0-9-]*$"
                 }
+              },
+              "post_fup_mbps": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9][a-z0-9-]*$"
+                }
+              },
+              "typical_speed_claim": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9][a-z0-9-]*$"
+                }
               }
             },
             "required": []
@@ -427,7 +465,9 @@
                     "public_ipv4",
                     "ipv6",
                     "static_ip",
-                    "bridge_mode"
+                    "bridge_mode",
+                    "post_fup_mbps",
+                    "typical_speed_claim"
                   ]
                 },
                 "value": {
