@@ -22,5 +22,53 @@
     "status": "under-review",
     "reason": "Delhi NCR public JioFiber/AirFiber offer page: ₹699 plus GST per month, advertised 100 Mbps. Confirm access technology and exact plan before admission.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.excitel.com/broadband-plans/delhi-ncr/",
+    "status": "under-review",
+    "reason": "Delhi NCR official starting-price observations, excluding GST: 300 Mbps Wi-Fi only INR/month 516,569,599,729 at 12,9,6,3 months respectively; 200 Mbps Wi-Fi only 466,519,549,629; 300 Mbps Wi-Fi+OTT 724,774,824,924; 200 Mbps Wi-Fi+OTT 699,749,799,899. Four distinct offers, 16 term prices; not 16 independent circle records. Upload, CGNAT and address eligibility unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.actcorp.in/broadband/bengaluru/broadband-plans",
+    "status": "under-review",
+    "reason": "ACT Bengaluru Performance Pack: advertised 50 Mbps starting INR 575; 100 Mbps starting INR 775. Provider claims equal upload/download speeds on Bengaluru plans. Exact term, GST, availability and network configuration unknown; no measurement.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tataplayfiber.com/broadband-plans/mumbai",
+    "status": "under-review",
+    "reason": "Tata Play Fiber Mumbai Mega OTT plans: advertised 1 Gbps INR 4200/month, 500 Mbps INR 2700/month, 300 Mbps INR 1750/month, all excluding GST and subject to variation. Three distinct speed tiers; upload, FUP and IP policies unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://alliancebroadband.co.in/tariff-tabular",
+    "status": "under-review",
+    "reason": "Alliance Broadband tariff register lists Kolkata and rest-of-India sections; ALLIANCE 1099 IPTV BANGLA: 30 days, 200 Mbps, unlimited data, INR 1099. Verify exact regional row and GST before admission; no independent measurement.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://wsc.cdr.bsnl.co.in/viewAllPlans",
+    "status": "under-review",
+    "reason": "BSNL official Bharat Fiber plan portal lists OTT and broadband categories; individual current circle and prices still need extraction. Do not use historical tariffs as current.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.gtplbroadband.com/gtpl-fiber-broadband-ahmedabad",
+    "status": "under-review",
+    "reason": "GTPL Ahmedabad official fiber broadband landing page identified. Exact price, validity and network policies not established. Secondary lead https://openstream.co.in/broadband/answers/gtpl-broadband-plans-in-ahmedabad requires primary cross-check.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.railwireinternet.com/plans",
+    "status": "under-review",
+    "reason": "RailWire East and West plan portal lists Maharashtra and different recharge terms. Operator attribution, specific tariff rows and circle applicability need confirmation.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://youbroadband.in/broadband-plans.php?city=pune",
+    "status": "under-review",
+    "reason": "YOU Broadband Pune official plan page; dynamic plan rendering requires extraction. Price and speed not inferred from unrendered template; secondary lead https://www.gadgets360.com/broadband-plans/you-broadband-pune.",
+    "checked_on": "2026-12-16"
   }
 ]
