@@ -184,5 +184,17 @@
     "status": "under-review",
     "reason": "Wave Fiber Telangana monthly plans: 50/100/150/200/300/500 Mbps at INR 410/550/635/720/931/1548 before 18% GST. 50 Mbps capped at 800 GB then 2 Mbps; 100 Mbps and above advertised uncapped. Free-to-use router and installation subject to terms; long-term bonus-month plans separate. Address eligibility, upload, IPv6, CGNAT and latency unverified.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://dennetworks.com/broadband-tariff-plans.html",
+    "status": "under-review",
+    "reason": "DEN Broadband official tariff table retrieved 2026-12-16: 50 Mbps down/17 up, typical 40/15, INR 590 plus GST per 30 days, 2000 GB then 2 Mbps; 100 down/33 up, typical 80/30, INR 1500 plus GST per 90 days, 3000 GB then 2 Mbps. Provider page https://dennetworks.com/broadband mentions selected Delhi, Gurgaon, Jodhpur, Kanpur and Jhansi pincodes and DOCSIS 3.0; table lacks circle-specific mapping and effective date. Verify availability and FUP reset period, IPv6, CGNAT and latency. Typical rates are provider claims, not measurements.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.airtel.in/plans/broadband/odisha/",
+    "status": "under-review",
+    "reason": "Airtel Odisha official regional plan page retrieved 2026-12-16: 40 Mbps INR 499/month plus GST, 100 Mbps INR 799/month plus GST, unlimited data and voice advertised; TV bundles distinct. Confirm address and access technology, FUP, upload, IPv6, CGNAT and actual latency; no measurement. Separate Odisha circle from Delhi and Sikkim.",
+    "checked_on": "2026-12-16"
   }
 ]
