@@ -196,5 +196,29 @@
     "status": "under-review",
     "reason": "Airtel Odisha official regional plan page retrieved 2026-12-16: 40 Mbps INR 499/month plus GST, 100 Mbps INR 799/month plus GST, unlimited data and voice advertised; TV bundles distinct. Confirm address and access technology, FUP, upload, IPv6, CGNAT and actual latency; no measurement. Separate Odisha circle from Delhi and Sikkim.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tripleplay.in/broadband-packages",
+    "status": "under-review",
+    "reason": "Triple Play official Gurgaon tariff page retrieved 2026-12-19 advertises a 200 Mbps unlimited plan at ₹700 monthly rental and displays ₹885 with GST, with installation/router offers on longer terms. Provider notes prepaid service, GST, feasibility and variable actual speeds. Upload, IPv6, CGNAT, latency, exact coverage and the apparent tax arithmetic discrepancy require verification.",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://ucnindia.com/broadband/plans",
+    "status": "under-review",
+    "reason": "UCN India official broadband plan page retrieved 2026-12-19 lists city-selectable long-term plans including 10 Mbps ₹250 effective monthly on 12 months, 20 Mbps ₹333, and 30 Mbps ₹350, all marked +GST. Exact selected-city mapping, installation/router costs, FUP, upload, IPv6, CGNAT and latency remain unverified.",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://orbitbroadband.in/Home/Plans",
+    "status": "under-review",
+    "reason": "Orbit Broadband official home-plan page retrieved 2026-12-19 advertises unlimited 30-day plans including Orbit 45 at ₹423/month, Orbit 80 at ₹508/month and Orbit 100 at ₹592/month, with longer-term prices. Taxes, service geography/address eligibility, upload, FUP definition, IPv6, CGNAT and latency need verification.",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://divyata.net/broadband/premium-broadband",
+    "status": "under-review",
+    "reason": "Divyata Gujarat official Premium broadband page retrieved 2026-12-19 advertises fibre plus wireless backup, native IPv6 and optional static IP. Example 80 Mbps plan is symmetric, 3,300 GB/month full-speed then 8 Mbps, ₹9,999 yearly plus GST. Address eligibility, CGNAT/default IPv4 behavior, installation/CPE charges and measured latency remain unverified.",
+    "checked_on": "2026-12-19"
   }
 ]
