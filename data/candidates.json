@@ -220,5 +220,29 @@
     "status": "under-review",
     "reason": "Divyata Gujarat official Premium broadband page retrieved 2026-12-19 advertises fibre plus wireless backup, native IPv6 and optional static IP. Example 80 Mbps plan is symmetric, 3,300 GB/month full-speed then 8 Mbps, ₹9,999 yearly plus GST. Address eligibility, CGNAT/default IPv4 behavior, installation/CPE charges and measured latency remain unverified.",
     "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://www.excitel.com/broadband-plans/",
+    "status": "under-review",
+    "reason": "Official Excitel broadband plans retrieved 2026-12-19 list Wi-Fi-only 200 Mbps at ₹466/month + GST and 300 Mbps at ₹516/month + GST on 12-month terms, with truly unlimited data, free-to-use dual-band router, ₹0 installation/security deposit and 18% GST. Excitel's official FAQ states no FUP. Upload symmetry, IPv6, CGNAT/public IPv4, peering and measured latency remain unverified.",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://www.netplus.co.in/broadband-plans/",
+    "status": "under-review",
+    "reason": "Official Netplus plans retrieved 2026-12-19 list unlimited-data tiers from 75 Mbps ₹449/month through 1 Gbps ₹2,499/month and explicitly state download and upload speed are up to the advertised tier. Netplus states availability across Punjab, Chandigarh, Haryana, Himachal Pradesh, Jammu & Kashmir and Rajasthan. GST/installation/CPE terms, IPv6, CGNAT/public IPv4, peering and measured latency require verification.",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://www.keralavisionisp.com/terms",
+    "status": "under-review",
+    "reason": "Official Kerala Vision Broadband terms retrieved 2026-12-19 explicitly state standard broadband is not intended to provide dedicated bandwidth or a dedicated/static public IP; customers needing those must use separately priced ILL service. This is useful public-IP policy evidence, but dynamic public IPv4 versus CGNAT, IPv6 behavior, residential plan pricing, upload symmetry and measured latency remain unverified.",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://www.hathway.com/Broadband/BusinessBroadband",
+    "status": "under-review",
+    "reason": "Official Hathway Business Broadband page retrieved 2026-12-19 explicitly advertises static IP addresses for server use and OFC-based business connectivity. Treat this as business-service evidence only, not proof that residential plans receive public/static IPs. Exact static-IP pricing, residential CGNAT/IPv6 behavior, upload symmetry, SLA terms and address availability remain unverified.",
+    "checked_on": "2026-12-19"
   }
 ]
